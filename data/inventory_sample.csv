@@ -1,0 +1,1729 @@
+date,month,sku,product,category,warehouse_store,stock_on_hand,reorder_level,unit_cost,unit_price,units_sold
+2025-01-01,2025-01,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,48,14,406.32,690.36,19
+2025-01-01,2025-01,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,8
+2025-01-01,2025-01,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,38,10,396.48,653.4,12
+2025-01-01,2025-01,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,76,26,304.55,469.83,28
+2025-01-01,2025-01,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,36,16,268.67,403.82,30
+2025-01-01,2025-01,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,35,10,414.07,715.54,6
+2025-01-01,2025-01,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,39
+2025-01-01,2025-01,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,51,12,393.59,689.5,2
+2025-01-01,2025-01,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,17
+2025-01-01,2025-01,SKU-010,Laptop Stand A,Electronics,Deira Store,97,31,103.31,176.64,52
+2025-01-01,2025-01,SKU-011,Laptop Stand B,Electronics,Main Warehouse,110,38,87.89,146.84,31
+2025-01-01,2025-01,SKU-012,Laptop Stand C,Electronics,Main Warehouse,1,25,78.09,106.58,28
+2025-01-01,2025-01,SKU-013,Smart Watch A,Electronics,Sharjah Store,31,12,337.67,501.69,14
+2025-01-01,2025-01,SKU-014,Smart Watch B,Electronics,Sharjah Store,17,6,52.76,88.51,8
+2025-01-01,2025-01,SKU-015,Smart Watch C,Electronics,Main Warehouse,92,31,373.04,617.43,39
+2025-01-01,2025-01,SKU-016,Power Bank A,Electronics,Sharjah Store,155,45,149.49,230.79,30
+2025-01-01,2025-01,SKU-017,Power Bank B,Electronics,Sharjah Store,105,23,336.45,577.97,0
+2025-01-01,2025-01,SKU-018,Power Bank C,Electronics,Dubai Mall Store,64,22,133.93,184.87,34
+2025-01-01,2025-01,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,28
+2025-01-01,2025-01,SKU-020,Webcam B,Electronics,Dubai Mall Store,0,8,346.1,519.67,10
+2025-01-01,2025-01,SKU-021,Webcam C,Electronics,Main Warehouse,96,34,339.68,516.39,42
+2025-01-01,2025-01,SKU-022,Keyboard A,Electronics,Sharjah Store,45,24,78.07,136.48,43
+2025-01-01,2025-01,SKU-023,Keyboard B,Electronics,Sharjah Store,7,27,275.45,471.36,29
+2025-01-01,2025-01,SKU-024,Keyboard C,Electronics,Main Warehouse,54,18,74.45,127.58,9
+2025-01-01,2025-01,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,30,8,265.51,405.32,6
+2025-01-01,2025-01,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,99,28,290.11,465.79,35
+2025-01-01,2025-01,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,45,9,133.42,229.24,0
+2025-01-01,2025-01,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,1,10,55.61,104.82,11
+2025-01-01,2025-01,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,67,14,318.9,499.95,0
+2025-01-01,2025-01,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,75,25,51.39,75.26,39
+2025-01-01,2025-01,SKU-031,Blender A,Home & Kitchen,Sharjah Store,72,19,47.44,78.54,20
+2025-01-01,2025-01,SKU-032,Blender B,Home & Kitchen,Sharjah Store,0,24,191.18,295.93,35
+2025-01-01,2025-01,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,1,5,325.17,478.3,4
+2025-01-01,2025-01,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,46,17,203.41,348.8,23
+2025-01-01,2025-01,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,96,22,39.61,75.15,1
+2025-01-01,2025-01,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,78,30,337.43,492.45,42
+2025-01-01,2025-01,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,36,12,258.97,388.06,16
+2025-01-01,2025-01,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,40,18,313.64,549.83,37
+2025-01-01,2025-01,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,76,32,57.81,95.7,48
+2025-01-01,2025-01,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,35,8,61.69,108.8,5
+2025-01-01,2025-01,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,41
+2025-01-01,2025-01,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,110,33,337.13,495.35,43
+2025-01-01,2025-01,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,74,32,203.59,348.42,43
+2025-01-01,2025-01,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,16,8,63.62,108.8,13
+2025-01-01,2025-01,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,92,32,148.54,254.27,39
+2025-01-01,2025-01,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,44,13,253.18,459.52,11
+2025-01-01,2025-01,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,21
+2025-01-01,2025-01,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,0,10,104.97,152.33,14
+2025-01-01,2025-01,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,79,28,178.46,295.45,44
+2025-01-01,2025-01,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,61,20,59.11,120.22,32
+2025-01-01,2025-01,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,16,8,59.61,113.15,17
+2025-01-01,2025-01,SKU-052,Denim Jeans A,Clothing,Sharjah Store,45,19,117.14,234.03,34
+2025-01-01,2025-01,SKU-053,Denim Jeans B,Clothing,Deira Store,119,44,103.91,194.85,74
+2025-01-01,2025-01,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,53,18,163.65,384.34,21
+2025-01-01,2025-01,SKU-055,Hoodie A,Clothing,Main Warehouse,102,48,160.48,282.61,83
+2025-01-01,2025-01,SKU-056,Hoodie B,Clothing,Dubai Mall Store,68,33,155.69,302.66,58
+2025-01-01,2025-01,SKU-057,Hoodie C,Clothing,Dubai Mall Store,47,12,17.26,34.51,7
+2025-01-01,2025-01,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,21,8,90.58,215.37,18
+2025-01-01,2025-01,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,204,52,33.82,73.95,44
+2025-01-01,2025-01,SKU-060,Running Shoes C,Clothing,Main Warehouse,137,43,78.45,172.58,44
+2025-01-01,2025-01,SKU-061,Cap A,Clothing,Deira Store,34,14,53.21,99.25,24
+2025-01-01,2025-01,SKU-062,Cap B,Clothing,Dubai Mall Store,101,38,79.06,162.65,75
+2025-01-01,2025-01,SKU-063,Cap C,Clothing,Deira Store,89,34,143.05,331.59,38
+2025-01-01,2025-01,SKU-064,Summer Dress A,Clothing,Deira Store,202,56,122.48,291.53,61
+2025-01-01,2025-01,SKU-065,Summer Dress B,Clothing,Main Warehouse,184,59,53.21,106.1,68
+2025-01-01,2025-01,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,74,15,58.31,129.0,0
+2025-01-01,2025-01,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,25,8,68.35,155.93,12
+2025-01-01,2025-01,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,70,28,122.62,268.98,38
+2025-01-01,2025-01,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,114,43,98.14,233.65,41
+2025-01-01,2025-01,SKU-070,Socks Pack A,Clothing,Deira Store,76,34,39.76,83.55,58
+2025-01-01,2025-01,SKU-071,Socks Pack B,Clothing,Main Warehouse,209,60,140.85,242.13,80
+2025-01-01,2025-01,SKU-072,Socks Pack C,Clothing,Sharjah Store,0,18,142.41,259.24,24
+2025-01-01,2025-01,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,14,45,128.34,264.92,48
+2025-01-01,2025-01,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,48,15,11.39,24.83,14
+2025-01-01,2025-01,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,67,24,84.75,169.13,34
+2025-01-01,2025-01,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,173,53,19.91,34.09,59
+2025-01-01,2025-01,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,0,28,66.4,155.9,30
+2025-01-01,2025-01,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,98,33,128.21,316.2,31
+2025-01-01,2025-01,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,65,20,92.47,213.64,22
+2025-01-01,2025-01,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,0,41,127.28,255.07,54
+2025-01-01,2025-01,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,68
+2025-01-01,2025-01,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,0,67,77.54,141.72,89
+2025-01-01,2025-01,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,132,50,24.03,41.91,74
+2025-01-01,2025-01,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,72,19,17.62,30.65,16
+2025-01-01,2025-01,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,157,64,65.52,141.86,77
+2025-01-01,2025-01,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,26,17,61.31,136.54,38
+2025-01-01,2025-01,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,84,36,130.75,299.59,76
+2025-01-01,2025-01,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,58,16,134.2,345.83,1
+2025-01-01,2025-01,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,107,30,104.4,207.37,34
+2025-01-01,2025-01,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,72,16,101.47,246.94,0
+2025-01-01,2025-01,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,30
+2025-01-01,2025-01,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,52,28,77.75,186.87,48
+2025-01-01,2025-01,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,148,51,62.07,116.39,38
+2025-01-01,2025-01,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,41,19,116.55,239.86,27
+2025-01-01,2025-01,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,47,10,71.89,175.59,0
+2025-01-01,2025-01,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,0,38,27.76,72.08,48
+2025-01-01,2025-01,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,89,26,211.52,330.23,32
+2025-01-01,2025-01,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,33,15,104.2,178.06,26
+2025-01-01,2025-01,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,28,11,209.24,373.27,17
+2025-01-01,2025-01,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,63,24,163.11,257.5,49
+2025-01-01,2025-01,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,59,21,87.26,131.44,16
+2025-01-01,2025-01,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,60,20,88.65,171.6,23
+2025-01-01,2025-01,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,21,7,54.84,86.86,9
+2025-01-01,2025-01,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,74,25,59.37,115.88,43
+2025-01-01,2025-01,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,63,21,211.95,360.72,31
+2025-01-01,2025-01,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,28,14,213.28,410.17,32
+2025-01-01,2025-01,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,81,26,124.33,200.49,22
+2025-01-01,2025-01,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,21,6,46.56,89.12,3
+2025-01-01,2025-01,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,83,24,177.38,279.9,22
+2025-01-01,2025-01,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,72,30,90.47,167.66,36
+2025-01-01,2025-01,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,2,26,53.91,81.85,27
+2025-01-01,2025-01,SKU-112,Football A,Sports & Fitness,Main Warehouse,16,7,179.88,351.13,13
+2025-01-01,2025-01,SKU-113,Football B,Sports & Fitness,Sharjah Store,19,6,123.32,215.42,6
+2025-01-01,2025-01,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,28,8,38.68,75.5,2
+2025-01-01,2025-01,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,95,23,114.15,182.71,1
+2025-01-01,2025-01,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,43,9,176.06,285.58,0
+2025-01-01,2025-01,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,0,20,205.96,411.3,23
+2025-01-01,2025-01,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,75,27,40.76,77.11,33
+2025-01-01,2025-01,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,25,10,80.82,123.11,16
+2025-01-01,2025-01,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,84,26,206.82,311.74,20
+2025-01-01,2025-01,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,61,14,59.36,116.53,0
+2025-01-01,2025-01,SKU-122,Notebook Pack B,Office Supplies,Deira Store,58,12,83.46,125.61,1
+2025-01-01,2025-01,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,78,36,28.5,56.96,60
+2025-01-01,2025-01,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,193,64,82.24,177.52,105
+2025-01-01,2025-01,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,14,33,29.83,52.16,28
+2025-01-01,2025-01,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,83
+2025-01-01,2025-01,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,117,26,33.04,55.55,1
+2025-01-01,2025-01,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,79,41,88.92,168.85,68
+2025-01-01,2025-01,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,184,50,21.76,45.84,1
+2025-01-01,2025-01,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,141,32,12.2,21.6,2
+2025-01-01,2025-01,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,60,23,12.36,23.13,37
+2025-01-01,2025-01,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,104,45,74.27,123.58,74
+2025-01-01,2025-01,SKU-133,Stapler A,Office Supplies,Main Warehouse,0,22,79.48,149.88,27
+2025-01-01,2025-01,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,91
+2025-01-01,2025-01,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,76
+2025-01-01,2025-01,SKU-136,File Folders A,Office Supplies,Sharjah Store,148,67,53.69,87.32,118
+2025-01-01,2025-01,SKU-137,File Folders B,Office Supplies,Sharjah Store,14,46,63.59,105.25,45
+2025-01-01,2025-01,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,155,35,76.5,164.79,1
+2025-01-01,2025-01,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,46,12,45.33,96.38,5
+2025-01-01,2025-01,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,41,16,25.0,42.27,26
+2025-01-01,2025-01,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,84,31,77.91,155.4,53
+2025-01-01,2025-01,SKU-142,Calculator A,Office Supplies,Sharjah Store,310,76,25.26,50.88,0
+2025-01-01,2025-01,SKU-143,Calculator B,Office Supplies,Deira Store,277,76,71.39,107.23,84
+2025-01-01,2025-01,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,158,64,59.95,124.43,94
+2025-02-01,2025-02,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,51,14,406.32,690.36,15
+2025-02-01,2025-02,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,1
+2025-02-01,2025-02,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,33,10,396.48,653.4,12
+2025-02-01,2025-02,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,77,26,304.55,469.83,38
+2025-02-01,2025-02,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,49,16,268.67,403.82,19
+2025-02-01,2025-02,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,33,10,414.07,715.54,10
+2025-02-01,2025-02,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,23
+2025-02-01,2025-02,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,51,12,393.59,689.5,0
+2025-02-01,2025-02,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,10
+2025-02-01,2025-02,SKU-010,Laptop Stand A,Electronics,Deira Store,96,31,103.31,176.64,47
+2025-02-01,2025-02,SKU-011,Laptop Stand B,Electronics,Main Warehouse,137,38,87.89,146.84,45
+2025-02-01,2025-02,SKU-012,Laptop Stand C,Electronics,Main Warehouse,0,25,78.09,106.58,29
+2025-02-01,2025-02,SKU-013,Smart Watch A,Electronics,Sharjah Store,44,12,337.67,501.69,8
+2025-02-01,2025-02,SKU-014,Smart Watch B,Electronics,Sharjah Store,21,6,52.76,88.51,6
+2025-02-01,2025-02,SKU-015,Smart Watch C,Electronics,Main Warehouse,99,31,373.04,617.43,39
+2025-02-01,2025-02,SKU-016,Power Bank A,Electronics,Sharjah Store,139,45,149.49,230.79,53
+2025-02-01,2025-02,SKU-017,Power Bank B,Electronics,Sharjah Store,105,23,336.45,577.97,0
+2025-02-01,2025-02,SKU-018,Power Bank C,Electronics,Dubai Mall Store,52,22,133.93,184.87,30
+2025-02-01,2025-02,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,15
+2025-02-01,2025-02,SKU-020,Webcam B,Electronics,Dubai Mall Store,0,8,346.1,519.67,7
+2025-02-01,2025-02,SKU-021,Webcam C,Electronics,Main Warehouse,105,34,339.68,516.39,57
+2025-02-01,2025-02,SKU-022,Keyboard A,Electronics,Sharjah Store,63,24,78.07,136.48,49
+2025-02-01,2025-02,SKU-023,Keyboard B,Electronics,Sharjah Store,0,27,275.45,471.36,24
+2025-02-01,2025-02,SKU-024,Keyboard C,Electronics,Main Warehouse,55,18,74.45,127.58,12
+2025-02-01,2025-02,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,17,8,265.51,405.32,14
+2025-02-01,2025-02,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,87,28,290.11,465.79,28
+2025-02-01,2025-02,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,45,9,133.42,229.24,0
+2025-02-01,2025-02,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,0,10,55.61,104.82,7
+2025-02-01,2025-02,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,67,14,318.9,499.95,0
+2025-02-01,2025-02,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,61,25,51.39,75.26,34
+2025-02-01,2025-02,SKU-031,Blender A,Home & Kitchen,Sharjah Store,45,19,47.44,78.54,27
+2025-02-01,2025-02,SKU-032,Blender B,Home & Kitchen,Sharjah Store,0,24,191.18,295.93,31
+2025-02-01,2025-02,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,0,5,325.17,478.3,5
+2025-02-01,2025-02,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,37,17,203.41,348.8,26
+2025-02-01,2025-02,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,96,22,39.61,75.15,0
+2025-02-01,2025-02,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,83,30,337.43,492.45,37
+2025-02-01,2025-02,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,42,12,258.97,388.06,15
+2025-02-01,2025-02,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,48,18,313.64,549.83,24
+2025-02-01,2025-02,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,88,32,57.81,95.7,38
+2025-02-01,2025-02,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,27,8,61.69,108.8,8
+2025-02-01,2025-02,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,48
+2025-02-01,2025-02,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,121,33,337.13,495.35,35
+2025-02-01,2025-02,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,90,32,203.59,348.42,35
+2025-02-01,2025-02,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,20,8,63.62,108.8,13
+2025-02-01,2025-02,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,105,32,148.54,254.27,38
+2025-02-01,2025-02,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,39,13,253.18,459.52,13
+2025-02-01,2025-02,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,20
+2025-02-01,2025-02,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,0,10,104.97,152.33,13
+2025-02-01,2025-02,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,80,28,178.46,295.45,34
+2025-02-01,2025-02,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,47,20,59.11,120.22,25
+2025-02-01,2025-02,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,27,8,59.61,113.15,6
+2025-02-01,2025-02,SKU-052,Denim Jeans A,Clothing,Sharjah Store,60,19,117.14,234.03,24
+2025-02-01,2025-02,SKU-053,Denim Jeans B,Clothing,Deira Store,151,44,103.91,194.85,43
+2025-02-01,2025-02,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,61,18,163.65,384.34,19
+2025-02-01,2025-02,SKU-055,Hoodie A,Clothing,Main Warehouse,118,48,160.48,282.61,87
+2025-02-01,2025-02,SKU-056,Hoodie B,Clothing,Dubai Mall Store,86,33,155.69,302.66,33
+2025-02-01,2025-02,SKU-057,Hoodie C,Clothing,Dubai Mall Store,43,12,17.26,34.51,14
+2025-02-01,2025-02,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,34,8,90.58,215.37,6
+2025-02-01,2025-02,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,188,52,33.82,73.95,60
+2025-02-01,2025-02,SKU-060,Running Shoes C,Clothing,Main Warehouse,143,43,78.45,172.58,38
+2025-02-01,2025-02,SKU-061,Cap A,Clothing,Deira Store,31,14,53.21,99.25,24
+2025-02-01,2025-02,SKU-062,Cap B,Clothing,Dubai Mall Store,123,38,79.06,162.65,57
+2025-02-01,2025-02,SKU-063,Cap C,Clothing,Deira Store,117,34,143.05,331.59,37
+2025-02-01,2025-02,SKU-064,Summer Dress A,Clothing,Deira Store,198,56,122.48,291.53,58
+2025-02-01,2025-02,SKU-065,Summer Dress B,Clothing,Main Warehouse,185,59,53.21,106.1,77
+2025-02-01,2025-02,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,74,15,58.31,129.0,0
+2025-02-01,2025-02,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,15,8,68.35,155.93,15
+2025-02-01,2025-02,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,92,28,122.62,268.98,29
+2025-02-01,2025-02,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,114,43,98.14,233.65,83
+2025-02-01,2025-02,SKU-070,Socks Pack A,Clothing,Deira Store,95,34,39.76,83.55,41
+2025-02-01,2025-02,SKU-071,Socks Pack B,Clothing,Main Warehouse,151,60,140.85,242.13,100
+2025-02-01,2025-02,SKU-072,Socks Pack C,Clothing,Sharjah Store,0,18,142.41,259.24,6
+2025-02-01,2025-02,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,0,45,128.34,264.92,58
+2025-02-01,2025-02,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,30,15,11.39,24.83,27
+2025-02-01,2025-02,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,85,24,84.75,169.13,22
+2025-02-01,2025-02,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,187,53,19.91,34.09,54
+2025-02-01,2025-02,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,7,28,66.4,155.9,33
+2025-02-01,2025-02,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,131,33,128.21,316.2,26
+2025-02-01,2025-02,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,74,20,92.47,213.64,16
+2025-02-01,2025-02,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,0,41,127.28,255.07,55
+2025-02-01,2025-02,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,70
+2025-02-01,2025-02,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,0,67,77.54,141.72,78
+2025-02-01,2025-02,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,176,50,24.03,41.91,41
+2025-02-01,2025-02,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,61,19,17.62,30.65,22
+2025-02-01,2025-02,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,198,64,65.52,141.86,100
+2025-02-01,2025-02,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,48,17,61.31,136.54,17
+2025-02-01,2025-02,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,114,36,130.75,299.59,45
+2025-02-01,2025-02,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,57,16,134.2,345.83,1
+2025-02-01,2025-02,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,94,30,104.4,207.37,44
+2025-02-01,2025-02,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,70,16,101.47,246.94,2
+2025-02-01,2025-02,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,18
+2025-02-01,2025-02,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,84,28,77.75,186.87,28
+2025-02-01,2025-02,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,174,51,62.07,116.39,53
+2025-02-01,2025-02,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,41,19,116.55,239.86,36
+2025-02-01,2025-02,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,47,10,71.89,175.59,0
+2025-02-01,2025-02,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,7,38,27.76,72.08,43
+2025-02-01,2025-02,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,70,26,211.52,330.23,30
+2025-02-01,2025-02,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,50,15,104.2,178.06,12
+2025-02-01,2025-02,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,39,11,209.24,373.27,9
+2025-02-01,2025-02,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,61,24,163.11,257.5,32
+2025-02-01,2025-02,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,66,21,87.26,131.44,24
+2025-02-01,2025-02,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,53,20,88.65,171.6,25
+2025-02-01,2025-02,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,19,7,54.84,86.86,7
+2025-02-01,2025-02,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,72,25,59.37,115.88,33
+2025-02-01,2025-02,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,36,21,211.95,360.72,40
+2025-02-01,2025-02,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,40,14,213.28,410.17,24
+2025-02-01,2025-02,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,80,26,124.33,200.49,33
+2025-02-01,2025-02,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,20,6,46.56,89.12,7
+2025-02-01,2025-02,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,87,24,177.38,279.9,25
+2025-02-01,2025-02,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,91,30,90.47,167.66,34
+2025-02-01,2025-02,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,0,26,53.91,81.85,34
+2025-02-01,2025-02,SKU-112,Football A,Sports & Fitness,Main Warehouse,18,7,179.88,351.13,11
+2025-02-01,2025-02,SKU-113,Football B,Sports & Fitness,Sharjah Store,18,6,123.32,215.42,12
+2025-02-01,2025-02,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,13,8,38.68,75.5,16
+2025-02-01,2025-02,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,95,23,114.15,182.71,0
+2025-02-01,2025-02,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,43,9,176.06,285.58,0
+2025-02-01,2025-02,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,0,20,205.96,411.3,8
+2025-02-01,2025-02,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,101,27,40.76,77.11,28
+2025-02-01,2025-02,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,39,10,80.82,123.11,10
+2025-02-01,2025-02,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,86,26,206.82,311.74,26
+2025-02-01,2025-02,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,61,14,59.36,116.53,0
+2025-02-01,2025-02,SKU-122,Notebook Pack B,Office Supplies,Deira Store,57,12,83.46,125.61,1
+2025-02-01,2025-02,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,100,36,28.5,56.96,69
+2025-02-01,2025-02,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,183,64,82.24,177.52,58
+2025-02-01,2025-02,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,0,33,29.83,52.16,43
+2025-02-01,2025-02,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,82
+2025-02-01,2025-02,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,117,26,33.04,55.55,0
+2025-02-01,2025-02,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,129,41,88.92,168.85,56
+2025-02-01,2025-02,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,182,50,21.76,45.84,2
+2025-02-01,2025-02,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,141,32,12.2,21.6,0
+2025-02-01,2025-02,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,82,23,12.36,23.13,19
+2025-02-01,2025-02,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,106,45,74.27,123.58,72
+2025-02-01,2025-02,SKU-133,Stapler A,Office Supplies,Main Warehouse,0,22,79.48,149.88,29
+2025-02-01,2025-02,SKU-134,Stapler B,Office Supplies,Deira Store,33,75,84.4,160.38,73
+2025-02-01,2025-02,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,52
+2025-02-01,2025-02,SKU-136,File Folders A,Office Supplies,Sharjah Store,192,67,53.69,87.32,67
+2025-02-01,2025-02,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,41
+2025-02-01,2025-02,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,153,35,76.5,164.79,2
+2025-02-01,2025-02,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,50,12,45.33,96.38,9
+2025-02-01,2025-02,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,41,16,25.0,42.27,37
+2025-02-01,2025-02,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,97,31,77.91,155.4,40
+2025-02-01,2025-02,SKU-142,Calculator A,Office Supplies,Sharjah Store,310,76,25.26,50.88,0
+2025-02-01,2025-02,SKU-143,Calculator B,Office Supplies,Deira Store,146,76,71.39,107.23,131
+2025-02-01,2025-02,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,154,64,59.95,124.43,84
+2025-03-01,2025-03,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,36,14,406.32,690.36,23
+2025-03-01,2025-03,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,2
+2025-03-01,2025-03,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,27,10,396.48,653.4,13
+2025-03-01,2025-03,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,76,26,304.55,469.83,34
+2025-03-01,2025-03,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,60,16,268.67,403.82,16
+2025-03-01,2025-03,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,30,10,414.07,715.54,17
+2025-03-01,2025-03,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,39
+2025-03-01,2025-03,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,50,12,393.59,689.5,1
+2025-03-01,2025-03,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,4
+2025-03-01,2025-03,SKU-010,Laptop Stand A,Electronics,Deira Store,79,31,103.31,176.64,46
+2025-03-01,2025-03,SKU-011,Laptop Stand B,Electronics,Main Warehouse,107,38,87.89,146.84,56
+2025-03-01,2025-03,SKU-012,Laptop Stand C,Electronics,Main Warehouse,0,25,78.09,106.58,15
+2025-03-01,2025-03,SKU-013,Smart Watch A,Electronics,Sharjah Store,41,12,337.67,501.69,16
+2025-03-01,2025-03,SKU-014,Smart Watch B,Electronics,Sharjah Store,23,6,52.76,88.51,4
+2025-03-01,2025-03,SKU-015,Smart Watch C,Electronics,Main Warehouse,85,31,373.04,617.43,42
+2025-03-01,2025-03,SKU-016,Power Bank A,Electronics,Sharjah Store,147,45,149.49,230.79,63
+2025-03-01,2025-03,SKU-017,Power Bank B,Electronics,Sharjah Store,105,23,336.45,577.97,0
+2025-03-01,2025-03,SKU-018,Power Bank C,Electronics,Dubai Mall Store,75,22,133.93,184.87,25
+2025-03-01,2025-03,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,17
+2025-03-01,2025-03,SKU-020,Webcam B,Electronics,Dubai Mall Store,5,8,346.1,519.67,6
+2025-03-01,2025-03,SKU-021,Webcam C,Electronics,Main Warehouse,94,34,339.68,516.39,36
+2025-03-01,2025-03,SKU-022,Keyboard A,Electronics,Sharjah Store,50,24,78.07,136.48,36
+2025-03-01,2025-03,SKU-023,Keyboard B,Electronics,Sharjah Store,0,27,275.45,471.36,16
+2025-03-01,2025-03,SKU-024,Keyboard C,Electronics,Main Warehouse,54,18,74.45,127.58,24
+2025-03-01,2025-03,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,22,8,265.51,405.32,12
+2025-03-01,2025-03,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,107,28,290.11,465.79,26
+2025-03-01,2025-03,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,45,9,133.42,229.24,0
+2025-03-01,2025-03,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,0,10,55.61,104.82,11
+2025-03-01,2025-03,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,65,14,318.9,499.95,2
+2025-03-01,2025-03,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,69,25,51.39,75.26,47
+2025-03-01,2025-03,SKU-031,Blender A,Home & Kitchen,Sharjah Store,42,19,47.44,78.54,37
+2025-03-01,2025-03,SKU-032,Blender B,Home & Kitchen,Sharjah Store,0,24,191.18,295.93,18
+2025-03-01,2025-03,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,0,5,325.17,478.3,3
+2025-03-01,2025-03,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,47,17,203.41,348.8,30
+2025-03-01,2025-03,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,95,22,39.61,75.15,1
+2025-03-01,2025-03,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,94,30,337.43,492.45,18
+2025-03-01,2025-03,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,27,12,258.97,388.06,19
+2025-03-01,2025-03,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,28,18,313.64,549.83,44
+2025-03-01,2025-03,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,86,32,57.81,95.7,31
+2025-03-01,2025-03,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,28,8,61.69,108.8,4
+2025-03-01,2025-03,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,10
+2025-03-01,2025-03,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,103,33,337.13,495.35,46
+2025-03-01,2025-03,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,65,32,203.59,348.42,65
+2025-03-01,2025-03,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,18,8,63.62,108.8,13
+2025-03-01,2025-03,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,118,32,148.54,254.27,29
+2025-03-01,2025-03,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,21,13,253.18,459.52,34
+2025-03-01,2025-03,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,5
+2025-03-01,2025-03,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,0,10,104.97,152.33,5
+2025-03-01,2025-03,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,67,28,178.46,295.45,57
+2025-03-01,2025-03,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,47,20,59.11,120.22,32
+2025-03-01,2025-03,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,25,8,59.61,113.15,12
+2025-03-01,2025-03,SKU-052,Denim Jeans A,Clothing,Sharjah Store,55,19,117.14,234.03,32
+2025-03-01,2025-03,SKU-053,Denim Jeans B,Clothing,Deira Store,152,44,103.91,194.85,43
+2025-03-01,2025-03,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,52,18,163.65,384.34,30
+2025-03-01,2025-03,SKU-055,Hoodie A,Clothing,Main Warehouse,139,48,160.48,282.61,59
+2025-03-01,2025-03,SKU-056,Hoodie B,Clothing,Dubai Mall Store,84,33,155.69,302.66,59
+2025-03-01,2025-03,SKU-057,Hoodie C,Clothing,Dubai Mall Store,37,12,17.26,34.51,12
+2025-03-01,2025-03,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,17,8,90.58,215.37,17
+2025-03-01,2025-03,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,190,52,33.82,73.95,28
+2025-03-01,2025-03,SKU-060,Running Shoes C,Clothing,Main Warehouse,125,43,78.45,172.58,80
+2025-03-01,2025-03,SKU-061,Cap A,Clothing,Deira Store,36,14,53.21,99.25,27
+2025-03-01,2025-03,SKU-062,Cap B,Clothing,Dubai Mall Store,134,38,79.06,162.65,39
+2025-03-01,2025-03,SKU-063,Cap C,Clothing,Deira Store,81,34,143.05,331.59,65
+2025-03-01,2025-03,SKU-064,Summer Dress A,Clothing,Deira Store,126,56,122.48,291.53,111
+2025-03-01,2025-03,SKU-065,Summer Dress B,Clothing,Main Warehouse,178,59,53.21,106.1,57
+2025-03-01,2025-03,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,74,15,58.31,129.0,0
+2025-03-01,2025-03,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,25,8,68.35,155.93,12
+2025-03-01,2025-03,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,69,28,122.62,268.98,33
+2025-03-01,2025-03,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,111,43,98.14,233.65,85
+2025-03-01,2025-03,SKU-070,Socks Pack A,Clothing,Deira Store,85,34,39.76,83.55,49
+2025-03-01,2025-03,SKU-071,Socks Pack B,Clothing,Main Warehouse,148,60,140.85,242.13,73
+2025-03-01,2025-03,SKU-072,Socks Pack C,Clothing,Sharjah Store,0,18,142.41,259.24,20
+2025-03-01,2025-03,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,0,45,128.34,264.92,60
+2025-03-01,2025-03,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,33,15,11.39,24.83,24
+2025-03-01,2025-03,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,63,24,84.75,169.13,31
+2025-03-01,2025-03,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,172,53,19.91,34.09,70
+2025-03-01,2025-03,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,0,28,66.4,155.9,32
+2025-03-01,2025-03,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,107,33,128.21,316.2,48
+2025-03-01,2025-03,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,65,20,92.47,213.64,26
+2025-03-01,2025-03,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,0,41,127.28,255.07,32
+2025-03-01,2025-03,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,67
+2025-03-01,2025-03,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,7,67,77.54,141.72,45
+2025-03-01,2025-03,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,169,50,24.03,41.91,56
+2025-03-01,2025-03,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,66,19,17.62,30.65,3
+2025-03-01,2025-03,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,175,64,65.52,141.86,62
+2025-03-01,2025-03,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,51,17,61.31,136.54,18
+2025-03-01,2025-03,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,90,36,130.75,299.59,64
+2025-03-01,2025-03,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,57,16,134.2,345.83,0
+2025-03-01,2025-03,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,64,30,104.4,207.37,64
+2025-03-01,2025-03,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,70,16,101.47,246.94,0
+2025-03-01,2025-03,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,32
+2025-03-01,2025-03,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,64,28,77.75,186.87,49
+2025-03-01,2025-03,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,177,51,62.07,116.39,64
+2025-03-01,2025-03,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,45,19,116.55,239.86,26
+2025-03-01,2025-03,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,47,10,71.89,175.59,0
+2025-03-01,2025-03,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,0,38,27.76,72.08,49
+2025-03-01,2025-03,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,73,26,211.52,330.23,32
+2025-03-01,2025-03,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,29,15,104.2,178.06,33
+2025-03-01,2025-03,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,29,11,209.24,373.27,12
+2025-03-01,2025-03,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,75,24,163.11,257.5,39
+2025-03-01,2025-03,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,66,21,87.26,131.44,34
+2025-03-01,2025-03,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,62,20,88.65,171.6,32
+2025-03-01,2025-03,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,15,7,54.84,86.86,11
+2025-03-01,2025-03,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,71,25,59.37,115.88,41
+2025-03-01,2025-03,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,46,21,211.95,360.72,34
+2025-03-01,2025-03,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,31,14,213.28,410.17,22
+2025-03-01,2025-03,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,60,26,124.33,200.49,49
+2025-03-01,2025-03,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,20,6,46.56,89.12,7
+2025-03-01,2025-03,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,62,24,177.38,279.9,36
+2025-03-01,2025-03,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,99,30,90.47,167.66,42
+2025-03-01,2025-03,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,0,26,53.91,81.85,28
+2025-03-01,2025-03,SKU-112,Football A,Sports & Fitness,Main Warehouse,24,7,179.88,351.13,10
+2025-03-01,2025-03,SKU-113,Football B,Sports & Fitness,Sharjah Store,19,6,123.32,215.42,6
+2025-03-01,2025-03,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,25,8,38.68,75.5,6
+2025-03-01,2025-03,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,95,23,114.15,182.71,0
+2025-03-01,2025-03,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,42,9,176.06,285.58,1
+2025-03-01,2025-03,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,2,20,205.96,411.3,26
+2025-03-01,2025-03,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,85,27,40.76,77.11,37
+2025-03-01,2025-03,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,29,10,80.82,123.11,10
+2025-03-01,2025-03,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,99,26,206.82,311.74,21
+2025-03-01,2025-03,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,61,14,59.36,116.53,0
+2025-03-01,2025-03,SKU-122,Notebook Pack B,Office Supplies,Deira Store,57,12,83.46,125.61,0
+2025-03-01,2025-03,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,101,36,28.5,56.96,48
+2025-03-01,2025-03,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,179,64,82.24,177.52,68
+2025-03-01,2025-03,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,0,33,29.83,52.16,14
+2025-03-01,2025-03,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,44
+2025-03-01,2025-03,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,115,26,33.04,55.55,2
+2025-03-01,2025-03,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,98,41,88.92,168.85,49
+2025-03-01,2025-03,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,179,50,21.76,45.84,3
+2025-03-01,2025-03,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,141,32,12.2,21.6,0
+2025-03-01,2025-03,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,68,23,12.36,23.13,23
+2025-03-01,2025-03,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,111,45,74.27,123.58,88
+2025-03-01,2025-03,SKU-133,Stapler A,Office Supplies,Main Warehouse,0,22,79.48,149.88,29
+2025-03-01,2025-03,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,84
+2025-03-01,2025-03,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,82
+2025-03-01,2025-03,SKU-136,File Folders A,Office Supplies,Sharjah Store,190,67,53.69,87.32,69
+2025-03-01,2025-03,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,13
+2025-03-01,2025-03,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,153,35,76.5,164.79,0
+2025-03-01,2025-03,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,34,12,45.33,96.38,17
+2025-03-01,2025-03,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,47,16,25.0,42.27,29
+2025-03-01,2025-03,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,63,31,77.91,155.4,53
+2025-03-01,2025-03,SKU-142,Calculator A,Office Supplies,Sharjah Store,310,76,25.26,50.88,0
+2025-03-01,2025-03,SKU-143,Calculator B,Office Supplies,Deira Store,215,76,71.39,107.23,82
+2025-03-01,2025-03,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,160,64,59.95,124.43,78
+2025-04-01,2025-04,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,35,14,406.32,690.36,21
+2025-04-01,2025-04,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,8
+2025-04-01,2025-04,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,28,10,396.48,653.4,17
+2025-04-01,2025-04,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,80,26,304.55,469.83,43
+2025-04-01,2025-04,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,50,16,268.67,403.82,19
+2025-04-01,2025-04,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,29,10,414.07,715.54,14
+2025-04-01,2025-04,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,17
+2025-04-01,2025-04,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,50,12,393.59,689.5,0
+2025-04-01,2025-04,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,5
+2025-04-01,2025-04,SKU-010,Laptop Stand A,Electronics,Deira Store,75,31,103.31,176.64,42
+2025-04-01,2025-04,SKU-011,Laptop Stand B,Electronics,Main Warehouse,131,38,87.89,146.84,40
+2025-04-01,2025-04,SKU-012,Laptop Stand C,Electronics,Main Warehouse,0,25,78.09,106.58,34
+2025-04-01,2025-04,SKU-013,Smart Watch A,Electronics,Sharjah Store,29,12,337.67,501.69,22
+2025-04-01,2025-04,SKU-014,Smart Watch B,Electronics,Sharjah Store,17,6,52.76,88.51,9
+2025-04-01,2025-04,SKU-015,Smart Watch C,Electronics,Main Warehouse,73,31,373.04,617.43,56
+2025-04-01,2025-04,SKU-016,Power Bank A,Electronics,Sharjah Store,110,45,149.49,230.79,65
+2025-04-01,2025-04,SKU-017,Power Bank B,Electronics,Sharjah Store,105,23,336.45,577.97,0
+2025-04-01,2025-04,SKU-018,Power Bank C,Electronics,Dubai Mall Store,75,22,133.93,184.87,29
+2025-04-01,2025-04,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,34
+2025-04-01,2025-04,SKU-020,Webcam B,Electronics,Dubai Mall Store,0,8,346.1,519.67,7
+2025-04-01,2025-04,SKU-021,Webcam C,Electronics,Main Warehouse,93,34,339.68,516.39,40
+2025-04-01,2025-04,SKU-022,Keyboard A,Electronics,Sharjah Store,64,24,78.07,136.48,33
+2025-04-01,2025-04,SKU-023,Keyboard B,Electronics,Sharjah Store,0,27,275.45,471.36,12
+2025-04-01,2025-04,SKU-024,Keyboard C,Electronics,Main Warehouse,42,18,74.45,127.58,25
+2025-04-01,2025-04,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,31,8,265.51,405.32,9
+2025-04-01,2025-04,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,99,28,290.11,465.79,33
+2025-04-01,2025-04,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,45,9,133.42,229.24,0
+2025-04-01,2025-04,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,0,10,55.61,104.82,14
+2025-04-01,2025-04,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,65,14,318.9,499.95,0
+2025-04-01,2025-04,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,41,25,51.39,75.26,56
+2025-04-01,2025-04,SKU-031,Blender A,Home & Kitchen,Sharjah Store,47,19,47.44,78.54,37
+2025-04-01,2025-04,SKU-032,Blender B,Home & Kitchen,Sharjah Store,11,24,191.18,295.93,18
+2025-04-01,2025-04,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,0,5,325.17,478.3,2
+2025-04-01,2025-04,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,29,17,203.41,348.8,37
+2025-04-01,2025-04,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,93,22,39.61,75.15,2
+2025-04-01,2025-04,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,103,30,337.43,492.45,35
+2025-04-01,2025-04,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,37,12,258.97,388.06,19
+2025-04-01,2025-04,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,53,18,313.64,549.83,27
+2025-04-01,2025-04,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,99,32,57.81,95.7,18
+2025-04-01,2025-04,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,22,8,61.69,108.8,11
+2025-04-01,2025-04,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,36
+2025-04-01,2025-04,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,83,33,337.13,495.35,57
+2025-04-01,2025-04,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,85,32,203.59,348.42,49
+2025-04-01,2025-04,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,19,8,63.62,108.8,16
+2025-04-01,2025-04,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,92,32,148.54,254.27,50
+2025-04-01,2025-04,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,25,13,253.18,459.52,29
+2025-04-01,2025-04,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,7
+2025-04-01,2025-04,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,0,10,104.97,152.33,7
+2025-04-01,2025-04,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,46,28,178.46,295.45,60
+2025-04-01,2025-04,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,59,20,59.11,120.22,35
+2025-04-01,2025-04,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,19,8,59.61,113.15,13
+2025-04-01,2025-04,SKU-052,Denim Jeans A,Clothing,Sharjah Store,50,19,117.14,234.03,33
+2025-04-01,2025-04,SKU-053,Denim Jeans B,Clothing,Deira Store,159,44,103.91,194.85,48
+2025-04-01,2025-04,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,23,18,163.65,384.34,42
+2025-04-01,2025-04,SKU-055,Hoodie A,Clothing,Main Warehouse,156,48,160.48,282.61,42
+2025-04-01,2025-04,SKU-056,Hoodie B,Clothing,Dubai Mall Store,67,33,155.69,302.66,60
+2025-04-01,2025-04,SKU-057,Hoodie C,Clothing,Dubai Mall Store,28,12,17.26,34.51,30
+2025-04-01,2025-04,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,27,8,90.58,215.37,9
+2025-04-01,2025-04,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,139,52,33.82,73.95,51
+2025-04-01,2025-04,SKU-060,Running Shoes C,Clothing,Main Warehouse,103,43,78.45,172.58,51
+2025-04-01,2025-04,SKU-061,Cap A,Clothing,Deira Store,37,14,53.21,99.25,24
+2025-04-01,2025-04,SKU-062,Cap B,Clothing,Dubai Mall Store,121,38,79.06,162.65,51
+2025-04-01,2025-04,SKU-063,Cap C,Clothing,Deira Store,79,34,143.05,331.59,48
+2025-04-01,2025-04,SKU-064,Summer Dress A,Clothing,Deira Store,164,56,122.48,291.53,78
+2025-04-01,2025-04,SKU-065,Summer Dress B,Clothing,Main Warehouse,155,59,53.21,106.1,70
+2025-04-01,2025-04,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,74,15,58.31,129.0,0
+2025-04-01,2025-04,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,31,8,68.35,155.93,8
+2025-04-01,2025-04,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,77,28,122.62,268.98,59
+2025-04-01,2025-04,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,127,43,98.14,233.65,55
+2025-04-01,2025-04,SKU-070,Socks Pack A,Clothing,Deira Store,104,34,39.76,83.55,35
+2025-04-01,2025-04,SKU-071,Socks Pack B,Clothing,Main Warehouse,180,60,140.85,242.13,81
+2025-04-01,2025-04,SKU-072,Socks Pack C,Clothing,Sharjah Store,0,18,142.41,259.24,20
+2025-04-01,2025-04,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,0,45,128.34,264.92,37
+2025-04-01,2025-04,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,47,15,11.39,24.83,19
+2025-04-01,2025-04,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,62,24,84.75,169.13,38
+2025-04-01,2025-04,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,180,53,19.91,34.09,68
+2025-04-01,2025-04,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,0,28,66.4,155.9,41
+2025-04-01,2025-04,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,79,33,128.21,316.2,58
+2025-04-01,2025-04,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,62,20,92.47,213.64,25
+2025-04-01,2025-04,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,0,41,127.28,255.07,59
+2025-04-01,2025-04,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,17
+2025-04-01,2025-04,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,0,67,77.54,141.72,81
+2025-04-01,2025-04,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,113,50,24.03,41.91,69
+2025-04-01,2025-04,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,59,19,17.62,30.65,34
+2025-04-01,2025-04,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,177,64,65.52,141.86,118
+2025-04-01,2025-04,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,20,17,61.31,136.54,44
+2025-04-01,2025-04,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,138,36,130.75,299.59,29
+2025-04-01,2025-04,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,56,16,134.2,345.83,1
+2025-04-01,2025-04,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,66,30,104.4,207.37,66
+2025-04-01,2025-04,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,70,16,101.47,246.94,0
+2025-04-01,2025-04,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,17
+2025-04-01,2025-04,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,97,28,77.75,186.87,31
+2025-04-01,2025-04,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,186,51,62.07,116.39,47
+2025-04-01,2025-04,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,55,19,116.55,239.86,35
+2025-04-01,2025-04,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,46,10,71.89,175.59,1
+2025-04-01,2025-04,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,0,38,27.76,72.08,30
+2025-04-01,2025-04,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,77,26,211.52,330.23,46
+2025-04-01,2025-04,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,57,15,104.2,178.06,12
+2025-04-01,2025-04,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,37,11,209.24,373.27,13
+2025-04-01,2025-04,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,46,24,163.11,257.5,41
+2025-04-01,2025-04,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,53,21,87.26,131.44,34
+2025-04-01,2025-04,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,37,20,88.65,171.6,45
+2025-04-01,2025-04,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,22,7,54.84,86.86,5
+2025-04-01,2025-04,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,85,25,59.37,115.88,37
+2025-04-01,2025-04,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,71,21,211.95,360.72,18
+2025-04-01,2025-04,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,30,14,213.28,410.17,20
+2025-04-01,2025-04,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,78,26,124.33,200.49,25
+2025-04-01,2025-04,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,19,6,46.56,89.12,7
+2025-04-01,2025-04,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,60,24,177.38,279.9,30
+2025-04-01,2025-04,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,86,30,90.47,167.66,41
+2025-04-01,2025-04,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,0,26,53.91,81.85,38
+2025-04-01,2025-04,SKU-112,Football A,Sports & Fitness,Main Warehouse,12,7,179.88,351.13,13
+2025-04-01,2025-04,SKU-113,Football B,Sports & Fitness,Sharjah Store,19,6,123.32,215.42,7
+2025-04-01,2025-04,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,25,8,38.68,75.5,11
+2025-04-01,2025-04,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,95,23,114.15,182.71,0
+2025-04-01,2025-04,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,42,9,176.06,285.58,0
+2025-04-01,2025-04,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,0,20,205.96,411.3,11
+2025-04-01,2025-04,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,93,27,40.76,77.11,28
+2025-04-01,2025-04,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,35,10,80.82,123.11,5
+2025-04-01,2025-04,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,70,26,206.82,311.74,38
+2025-04-01,2025-04,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,61,14,59.36,116.53,0
+2025-04-01,2025-04,SKU-122,Notebook Pack B,Office Supplies,Deira Store,57,12,83.46,125.61,0
+2025-04-01,2025-04,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,123,36,28.5,56.96,48
+2025-04-01,2025-04,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,185,64,82.24,177.52,98
+2025-04-01,2025-04,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,0,33,29.83,52.16,38
+2025-04-01,2025-04,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,91
+2025-04-01,2025-04,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,115,26,33.04,55.55,0
+2025-04-01,2025-04,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,53,41,88.92,168.85,92
+2025-04-01,2025-04,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,179,50,21.76,45.84,0
+2025-04-01,2025-04,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,140,32,12.2,21.6,1
+2025-04-01,2025-04,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,67,23,12.36,23.13,40
+2025-04-01,2025-04,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,144,45,74.27,123.58,56
+2025-04-01,2025-04,SKU-133,Stapler A,Office Supplies,Main Warehouse,0,22,79.48,149.88,12
+2025-04-01,2025-04,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,89
+2025-04-01,2025-04,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,70
+2025-04-01,2025-04,SKU-136,File Folders A,Office Supplies,Sharjah Store,202,67,53.69,87.32,82
+2025-04-01,2025-04,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,31
+2025-04-01,2025-04,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,152,35,76.5,164.79,1
+2025-04-01,2025-04,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,41,12,45.33,96.38,17
+2025-04-01,2025-04,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,43,16,25.0,42.27,24
+2025-04-01,2025-04,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,72,31,77.91,155.4,49
+2025-04-01,2025-04,SKU-142,Calculator A,Office Supplies,Sharjah Store,310,76,25.26,50.88,0
+2025-04-01,2025-04,SKU-143,Calculator B,Office Supplies,Deira Store,154,76,71.39,107.23,119
+2025-04-01,2025-04,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,127,64,59.95,124.43,105
+2025-05-01,2025-05,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,38,14,406.32,690.36,21
+2025-05-01,2025-05,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,6
+2025-05-01,2025-05,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,36,10,396.48,653.4,14
+2025-05-01,2025-05,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,87,26,304.55,469.83,37
+2025-05-01,2025-05,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,57,16,268.67,403.82,18
+2025-05-01,2025-05,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,21,10,414.07,715.54,16
+2025-05-01,2025-05,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,42
+2025-05-01,2025-05,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,50,12,393.59,689.5,0
+2025-05-01,2025-05,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,11
+2025-05-01,2025-05,SKU-010,Laptop Stand A,Electronics,Deira Store,75,31,103.31,176.64,64
+2025-05-01,2025-05,SKU-011,Laptop Stand B,Electronics,Main Warehouse,93,38,87.89,146.84,86
+2025-05-01,2025-05,SKU-012,Laptop Stand C,Electronics,Main Warehouse,0,25,78.09,106.58,18
+2025-05-01,2025-05,SKU-013,Smart Watch A,Electronics,Sharjah Store,45,12,337.67,501.69,13
+2025-05-01,2025-05,SKU-014,Smart Watch B,Electronics,Sharjah Store,22,6,52.76,88.51,7
+2025-05-01,2025-05,SKU-015,Smart Watch C,Electronics,Main Warehouse,97,31,373.04,617.43,44
+2025-05-01,2025-05,SKU-016,Power Bank A,Electronics,Sharjah Store,139,45,149.49,230.79,48
+2025-05-01,2025-05,SKU-017,Power Bank B,Electronics,Sharjah Store,105,23,336.45,577.97,0
+2025-05-01,2025-05,SKU-018,Power Bank C,Electronics,Dubai Mall Store,62,22,133.93,184.87,34
+2025-05-01,2025-05,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,15
+2025-05-01,2025-05,SKU-020,Webcam B,Electronics,Dubai Mall Store,0,8,346.1,519.67,3
+2025-05-01,2025-05,SKU-021,Webcam C,Electronics,Main Warehouse,94,34,339.68,516.39,64
+2025-05-01,2025-05,SKU-022,Keyboard A,Electronics,Sharjah Store,52,24,78.07,136.48,36
+2025-05-01,2025-05,SKU-023,Keyboard B,Electronics,Sharjah Store,0,27,275.45,471.36,37
+2025-05-01,2025-05,SKU-024,Keyboard C,Electronics,Main Warehouse,48,18,74.45,127.58,21
+2025-05-01,2025-05,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,21,8,265.51,405.32,10
+2025-05-01,2025-05,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,72,28,290.11,465.79,40
+2025-05-01,2025-05,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,45,9,133.42,229.24,0
+2025-05-01,2025-05,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,0,10,55.61,104.82,3
+2025-05-01,2025-05,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,65,14,318.9,499.95,0
+2025-05-01,2025-05,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,58,25,51.39,75.26,44
+2025-05-01,2025-05,SKU-031,Blender A,Home & Kitchen,Sharjah Store,64,19,47.44,78.54,19
+2025-05-01,2025-05,SKU-032,Blender B,Home & Kitchen,Sharjah Store,0,24,191.18,295.93,27
+2025-05-01,2025-05,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,0,5,325.17,478.3,3
+2025-05-01,2025-05,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,53,17,203.41,348.8,23
+2025-05-01,2025-05,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,91,22,39.61,75.15,2
+2025-05-01,2025-05,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,67,30,337.43,492.45,47
+2025-05-01,2025-05,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,34,12,258.97,388.06,17
+2025-05-01,2025-05,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,35,18,313.64,549.83,32
+2025-05-01,2025-05,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,76,32,57.81,95.7,49
+2025-05-01,2025-05,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,23,8,61.69,108.8,16
+2025-05-01,2025-05,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,18
+2025-05-01,2025-05,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,61,33,337.13,495.35,66
+2025-05-01,2025-05,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,93,32,203.59,348.42,49
+2025-05-01,2025-05,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,22,8,63.62,108.8,10
+2025-05-01,2025-05,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,100,32,148.54,254.27,34
+2025-05-01,2025-05,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,30,13,253.18,459.52,28
+2025-05-01,2025-05,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,18
+2025-05-01,2025-05,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,0,10,104.97,152.33,5
+2025-05-01,2025-05,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,58,28,178.46,295.45,58
+2025-05-01,2025-05,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,81,20,59.11,120.22,13
+2025-05-01,2025-05,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,27,8,59.61,113.15,12
+2025-05-01,2025-05,SKU-052,Denim Jeans A,Clothing,Sharjah Store,51,19,117.14,234.03,20
+2025-05-01,2025-05,SKU-053,Denim Jeans B,Clothing,Deira Store,122,44,103.91,194.85,48
+2025-05-01,2025-05,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,39,18,163.65,384.34,38
+2025-05-01,2025-05,SKU-055,Hoodie A,Clothing,Main Warehouse,153,48,160.48,282.61,46
+2025-05-01,2025-05,SKU-056,Hoodie B,Clothing,Dubai Mall Store,69,33,155.69,302.66,64
+2025-05-01,2025-05,SKU-057,Hoodie C,Clothing,Dubai Mall Store,35,12,17.26,34.51,14
+2025-05-01,2025-05,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,21,8,90.58,215.37,13
+2025-05-01,2025-05,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,141,52,33.82,73.95,90
+2025-05-01,2025-05,SKU-060,Running Shoes C,Clothing,Main Warehouse,118,43,78.45,172.58,63
+2025-05-01,2025-05,SKU-061,Cap A,Clothing,Deira Store,37,14,53.21,99.25,23
+2025-05-01,2025-05,SKU-062,Cap B,Clothing,Dubai Mall Store,93,38,79.06,162.65,65
+2025-05-01,2025-05,SKU-063,Cap C,Clothing,Deira Store,99,34,143.05,331.59,54
+2025-05-01,2025-05,SKU-064,Summer Dress A,Clothing,Deira Store,162,56,122.48,291.53,93
+2025-05-01,2025-05,SKU-065,Summer Dress B,Clothing,Main Warehouse,156,59,53.21,106.1,101
+2025-05-01,2025-05,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,74,15,58.31,129.0,0
+2025-05-01,2025-05,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,15,8,68.35,155.93,19
+2025-05-01,2025-05,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,76,28,122.62,268.98,50
+2025-05-01,2025-05,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,111,43,98.14,233.65,80
+2025-05-01,2025-05,SKU-070,Socks Pack A,Clothing,Deira Store,96,34,39.76,83.55,67
+2025-05-01,2025-05,SKU-071,Socks Pack B,Clothing,Main Warehouse,179,60,140.85,242.13,103
+2025-05-01,2025-05,SKU-072,Socks Pack C,Clothing,Sharjah Store,0,18,142.41,259.24,27
+2025-05-01,2025-05,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,0,45,128.34,264.92,55
+2025-05-01,2025-05,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,58,15,11.39,24.83,16
+2025-05-01,2025-05,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,42,24,84.75,169.13,45
+2025-05-01,2025-05,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,108,53,19.91,34.09,81
+2025-05-01,2025-05,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,0,28,66.4,155.9,40
+2025-05-01,2025-05,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,77,33,128.21,316.2,51
+2025-05-01,2025-05,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,58,20,92.47,213.64,22
+2025-05-01,2025-05,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,0,41,127.28,255.07,51
+2025-05-01,2025-05,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,67
+2025-05-01,2025-05,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,0,67,77.54,141.72,93
+2025-05-01,2025-05,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,146,50,24.03,41.91,91
+2025-05-01,2025-05,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,56,19,17.62,30.65,36
+2025-05-01,2025-05,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,160,64,65.52,141.86,79
+2025-05-01,2025-05,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,46,17,61.31,136.54,31
+2025-05-01,2025-05,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,114,36,130.75,299.59,36
+2025-05-01,2025-05,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,56,16,134.2,345.83,0
+2025-05-01,2025-05,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,83,30,104.4,207.37,51
+2025-05-01,2025-05,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,69,16,101.47,246.94,1
+2025-05-01,2025-05,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,14
+2025-05-01,2025-05,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,59,28,77.75,186.87,52
+2025-05-01,2025-05,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,138,51,62.07,116.39,74
+2025-05-01,2025-05,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,57,19,116.55,239.86,31
+2025-05-01,2025-05,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,46,10,71.89,175.59,0
+2025-05-01,2025-05,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,0,38,27.76,72.08,21
+2025-05-01,2025-05,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,79,26,211.52,330.23,32
+2025-05-01,2025-05,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,41,15,104.2,178.06,20
+2025-05-01,2025-05,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,22,11,209.24,373.27,20
+2025-05-01,2025-05,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,79,24,163.11,257.5,36
+2025-05-01,2025-05,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,34,21,87.26,131.44,41
+2025-05-01,2025-05,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,34,20,88.65,171.6,46
+2025-05-01,2025-05,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,20,7,54.84,86.86,9
+2025-05-01,2025-05,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,62,25,59.37,115.88,34
+2025-05-01,2025-05,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,73,21,211.95,360.72,23
+2025-05-01,2025-05,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,34,14,213.28,410.17,24
+2025-05-01,2025-05,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,96,26,124.33,200.49,29
+2025-05-01,2025-05,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,11,6,46.56,89.12,13
+2025-05-01,2025-05,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,79,24,177.38,279.9,27
+2025-05-01,2025-05,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,67,30,90.47,167.66,44
+2025-05-01,2025-05,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,0,26,53.91,81.85,11
+2025-05-01,2025-05,SKU-112,Football A,Sports & Fitness,Main Warehouse,23,7,179.88,351.13,11
+2025-05-01,2025-05,SKU-113,Football B,Sports & Fitness,Sharjah Store,28,6,123.32,215.42,1
+2025-05-01,2025-05,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,24,8,38.68,75.5,9
+2025-05-01,2025-05,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,94,23,114.15,182.71,1
+2025-05-01,2025-05,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,42,9,176.06,285.58,0
+2025-05-01,2025-05,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,0,20,205.96,411.3,25
+2025-05-01,2025-05,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,61,27,40.76,77.11,41
+2025-05-01,2025-05,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,17,10,80.82,123.11,27
+2025-05-01,2025-05,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,63,26,206.82,311.74,31
+2025-05-01,2025-05,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,61,14,59.36,116.53,0
+2025-05-01,2025-05,SKU-122,Notebook Pack B,Office Supplies,Deira Store,56,12,83.46,125.61,1
+2025-05-01,2025-05,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,126,36,28.5,56.96,49
+2025-05-01,2025-05,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,145,64,82.24,177.52,136
+2025-05-01,2025-05,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,0,33,29.83,52.16,41
+2025-05-01,2025-05,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,24
+2025-05-01,2025-05,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,115,26,33.04,55.55,0
+2025-05-01,2025-05,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,77,41,88.92,168.85,74
+2025-05-01,2025-05,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,176,50,21.76,45.84,3
+2025-05-01,2025-05,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,140,32,12.2,21.6,0
+2025-05-01,2025-05,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,50,23,12.36,23.13,36
+2025-05-01,2025-05,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,117,45,74.27,123.58,51
+2025-05-01,2025-05,SKU-133,Stapler A,Office Supplies,Main Warehouse,12,22,79.48,149.88,16
+2025-05-01,2025-05,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,34
+2025-05-01,2025-05,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,70
+2025-05-01,2025-05,SKU-136,File Folders A,Office Supplies,Sharjah Store,174,67,53.69,87.32,132
+2025-05-01,2025-05,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,54
+2025-05-01,2025-05,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,152,35,76.5,164.79,0
+2025-05-01,2025-05,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,32,12,45.33,96.38,15
+2025-05-01,2025-05,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,42,16,25.0,42.27,35
+2025-05-01,2025-05,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,127,31,77.91,155.4,18
+2025-05-01,2025-05,SKU-142,Calculator A,Office Supplies,Sharjah Store,307,76,25.26,50.88,3
+2025-05-01,2025-05,SKU-143,Calculator B,Office Supplies,Deira Store,247,76,71.39,107.23,106
+2025-05-01,2025-05,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,203,64,59.95,124.43,89
+2025-06-01,2025-06,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,50,14,406.32,690.36,11
+2025-06-01,2025-06,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,8
+2025-06-01,2025-06,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,31,10,396.48,653.4,14
+2025-06-01,2025-06,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,93,26,304.55,469.83,25
+2025-06-01,2025-06,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,63,16,268.67,403.82,13
+2025-06-01,2025-06,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,27,10,414.07,715.54,13
+2025-06-01,2025-06,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,13
+2025-06-01,2025-06,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,50,12,393.59,689.5,0
+2025-06-01,2025-06,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,10
+2025-06-01,2025-06,SKU-010,Laptop Stand A,Electronics,Deira Store,86,31,103.31,176.64,41
+2025-06-01,2025-06,SKU-011,Laptop Stand B,Electronics,Main Warehouse,123,38,87.89,146.84,49
+2025-06-01,2025-06,SKU-012,Laptop Stand C,Electronics,Main Warehouse,0,25,78.09,106.58,9
+2025-06-01,2025-06,SKU-013,Smart Watch A,Electronics,Sharjah Store,37,12,337.67,501.69,18
+2025-06-01,2025-06,SKU-014,Smart Watch B,Electronics,Sharjah Store,17,6,52.76,88.51,8
+2025-06-01,2025-06,SKU-015,Smart Watch C,Electronics,Main Warehouse,93,31,373.04,617.43,49
+2025-06-01,2025-06,SKU-016,Power Bank A,Electronics,Sharjah Store,119,45,149.49,230.79,45
+2025-06-01,2025-06,SKU-017,Power Bank B,Electronics,Sharjah Store,105,23,336.45,577.97,0
+2025-06-01,2025-06,SKU-018,Power Bank C,Electronics,Dubai Mall Store,82,22,133.93,184.87,18
+2025-06-01,2025-06,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,28
+2025-06-01,2025-06,SKU-020,Webcam B,Electronics,Dubai Mall Store,0,8,346.1,519.67,10
+2025-06-01,2025-06,SKU-021,Webcam C,Electronics,Main Warehouse,80,34,339.68,516.39,53
+2025-06-01,2025-06,SKU-022,Keyboard A,Electronics,Sharjah Store,86,24,78.07,136.48,25
+2025-06-01,2025-06,SKU-023,Keyboard B,Electronics,Sharjah Store,0,27,275.45,471.36,20
+2025-06-01,2025-06,SKU-024,Keyboard C,Electronics,Main Warehouse,44,18,74.45,127.58,24
+2025-06-01,2025-06,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,28,8,265.51,405.32,3
+2025-06-01,2025-06,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,71,28,290.11,465.79,45
+2025-06-01,2025-06,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,45,9,133.42,229.24,0
+2025-06-01,2025-06,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,1,10,55.61,104.82,10
+2025-06-01,2025-06,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,65,14,318.9,499.95,0
+2025-06-01,2025-06,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,70,25,51.39,75.26,35
+2025-06-01,2025-06,SKU-031,Blender A,Home & Kitchen,Sharjah Store,63,19,47.44,78.54,26
+2025-06-01,2025-06,SKU-032,Blender B,Home & Kitchen,Sharjah Store,0,24,191.18,295.93,30
+2025-06-01,2025-06,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,0,5,325.17,478.3,5
+2025-06-01,2025-06,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,49,17,203.41,348.8,21
+2025-06-01,2025-06,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,91,22,39.61,75.15,0
+2025-06-01,2025-06,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,86,30,337.43,492.45,34
+2025-06-01,2025-06,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,33,12,258.97,388.06,20
+2025-06-01,2025-06,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,50,18,313.64,549.83,17
+2025-06-01,2025-06,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,115,32,57.81,95.7,34
+2025-06-01,2025-06,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,19,8,61.69,108.8,10
+2025-06-01,2025-06,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,48
+2025-06-01,2025-06,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,114,33,337.13,495.35,38
+2025-06-01,2025-06,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,99,32,203.59,348.42,43
+2025-06-01,2025-06,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,15,8,63.62,108.8,14
+2025-06-01,2025-06,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,80,32,148.54,254.27,51
+2025-06-01,2025-06,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,37,13,253.18,459.52,26
+2025-06-01,2025-06,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,16
+2025-06-01,2025-06,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,5,10,104.97,152.33,9
+2025-06-01,2025-06,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,72,28,178.46,295.45,46
+2025-06-01,2025-06,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,63,20,59.11,120.22,30
+2025-06-01,2025-06,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,21,8,59.61,113.15,15
+2025-06-01,2025-06,SKU-052,Denim Jeans A,Clothing,Sharjah Store,49,19,117.14,234.03,24
+2025-06-01,2025-06,SKU-053,Denim Jeans B,Clothing,Deira Store,117,44,103.91,194.85,66
+2025-06-01,2025-06,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,45,18,163.65,384.34,29
+2025-06-01,2025-06,SKU-055,Hoodie A,Clothing,Main Warehouse,135,48,160.48,282.61,59
+2025-06-01,2025-06,SKU-056,Hoodie B,Clothing,Dubai Mall Store,77,33,155.69,302.66,43
+2025-06-01,2025-06,SKU-057,Hoodie C,Clothing,Dubai Mall Store,47,12,17.26,34.51,11
+2025-06-01,2025-06,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,23,8,90.58,215.37,10
+2025-06-01,2025-06,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,143,52,33.82,73.95,42
+2025-06-01,2025-06,SKU-060,Running Shoes C,Clothing,Main Warehouse,129,43,78.45,172.58,67
+2025-06-01,2025-06,SKU-061,Cap A,Clothing,Deira Store,35,14,53.21,99.25,20
+2025-06-01,2025-06,SKU-062,Cap B,Clothing,Dubai Mall Store,91,38,79.06,162.65,46
+2025-06-01,2025-06,SKU-063,Cap C,Clothing,Deira Store,82,34,143.05,331.59,50
+2025-06-01,2025-06,SKU-064,Summer Dress A,Clothing,Deira Store,184,56,122.48,291.53,74
+2025-06-01,2025-06,SKU-065,Summer Dress B,Clothing,Main Warehouse,140,59,53.21,106.1,74
+2025-06-01,2025-06,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,74,15,58.31,129.0,0
+2025-06-01,2025-06,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,21,8,68.35,155.93,16
+2025-06-01,2025-06,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,80,28,122.62,268.98,44
+2025-06-01,2025-06,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,135,43,98.14,233.65,43
+2025-06-01,2025-06,SKU-070,Socks Pack A,Clothing,Deira Store,92,34,39.76,83.55,62
+2025-06-01,2025-06,SKU-071,Socks Pack B,Clothing,Main Warehouse,224,60,140.85,242.13,61
+2025-06-01,2025-06,SKU-072,Socks Pack C,Clothing,Sharjah Store,0,18,142.41,259.24,13
+2025-06-01,2025-06,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,0,45,128.34,264.92,27
+2025-06-01,2025-06,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,32,15,11.39,24.83,30
+2025-06-01,2025-06,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,75,24,84.75,169.13,30
+2025-06-01,2025-06,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,140,53,19.91,34.09,72
+2025-06-01,2025-06,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,0,28,66.4,155.9,18
+2025-06-01,2025-06,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,84,33,128.21,316.2,46
+2025-06-01,2025-06,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,61,20,92.47,213.64,31
+2025-06-01,2025-06,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,0,41,127.28,255.07,48
+2025-06-01,2025-06,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,40
+2025-06-01,2025-06,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,0,67,77.54,141.72,88
+2025-06-01,2025-06,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,180,50,24.03,41.91,57
+2025-06-01,2025-06,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,48,19,17.62,30.65,26
+2025-06-01,2025-06,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,158,64,65.52,141.86,90
+2025-06-01,2025-06,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,41,17,61.31,136.54,37
+2025-06-01,2025-06,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,74,36,130.75,299.59,57
+2025-06-01,2025-06,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,54,16,134.2,345.83,2
+2025-06-01,2025-06,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,93,30,104.4,207.37,26
+2025-06-01,2025-06,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,69,16,101.47,246.94,0
+2025-06-01,2025-06,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,15
+2025-06-01,2025-06,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,88,28,77.75,186.87,30
+2025-06-01,2025-06,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,149,51,62.07,116.39,91
+2025-06-01,2025-06,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,59,19,116.55,239.86,21
+2025-06-01,2025-06,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,46,10,71.89,175.59,0
+2025-06-01,2025-06,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,0,38,27.76,72.08,43
+2025-06-01,2025-06,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,70,26,211.52,330.23,42
+2025-06-01,2025-06,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,54,15,104.2,178.06,6
+2025-06-01,2025-06,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,36,11,209.24,373.27,15
+2025-06-01,2025-06,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,61,24,163.11,257.5,27
+2025-06-01,2025-06,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,69,21,87.26,131.44,29
+2025-06-01,2025-06,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,62,20,88.65,171.6,33
+2025-06-01,2025-06,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,19,7,54.84,86.86,12
+2025-06-01,2025-06,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,92,25,59.37,115.88,25
+2025-06-01,2025-06,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,72,21,211.95,360.72,29
+2025-06-01,2025-06,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,31,14,213.28,410.17,26
+2025-06-01,2025-06,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,102,26,124.33,200.49,18
+2025-06-01,2025-06,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,18,6,46.56,89.12,9
+2025-06-01,2025-06,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,71,24,177.38,279.9,36
+2025-06-01,2025-06,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,87,30,90.47,167.66,40
+2025-06-01,2025-06,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,0,26,53.91,81.85,14
+2025-06-01,2025-06,SKU-112,Football A,Sports & Fitness,Main Warehouse,17,7,179.88,351.13,14
+2025-06-01,2025-06,SKU-113,Football B,Sports & Fitness,Sharjah Store,17,6,123.32,215.42,11
+2025-06-01,2025-06,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,23,8,38.68,75.5,9
+2025-06-01,2025-06,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,93,23,114.15,182.71,1
+2025-06-01,2025-06,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,42,9,176.06,285.58,0
+2025-06-01,2025-06,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,0,20,205.96,411.3,9
+2025-06-01,2025-06,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,100,27,40.76,77.11,24
+2025-06-01,2025-06,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,33,10,80.82,123.11,9
+2025-06-01,2025-06,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,79,26,206.82,311.74,44
+2025-06-01,2025-06,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,60,14,59.36,116.53,1
+2025-06-01,2025-06,SKU-122,Notebook Pack B,Office Supplies,Deira Store,56,12,83.46,125.61,0
+2025-06-01,2025-06,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,106,36,28.5,56.96,52
+2025-06-01,2025-06,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,127,64,82.24,177.52,105
+2025-06-01,2025-06,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,0,33,29.83,52.16,42
+2025-06-01,2025-06,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,28
+2025-06-01,2025-06,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,113,26,33.04,55.55,2
+2025-06-01,2025-06,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,122,41,88.92,168.85,56
+2025-06-01,2025-06,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,175,50,21.76,45.84,1
+2025-06-01,2025-06,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,140,32,12.2,21.6,0
+2025-06-01,2025-06,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,54,23,12.36,23.13,34
+2025-06-01,2025-06,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,102,45,74.27,123.58,80
+2025-06-01,2025-06,SKU-133,Stapler A,Office Supplies,Main Warehouse,5,22,79.48,149.88,24
+2025-06-01,2025-06,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,47
+2025-06-01,2025-06,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,32
+2025-06-01,2025-06,SKU-136,File Folders A,Office Supplies,Sharjah Store,199,67,53.69,87.32,97
+2025-06-01,2025-06,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,65
+2025-06-01,2025-06,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,150,35,76.5,164.79,2
+2025-06-01,2025-06,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,35,12,45.33,96.38,10
+2025-06-01,2025-06,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,54,16,25.0,42.27,19
+2025-06-01,2025-06,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,88,31,77.91,155.4,58
+2025-06-01,2025-06,SKU-142,Calculator A,Office Supplies,Sharjah Store,307,76,25.26,50.88,0
+2025-06-01,2025-06,SKU-143,Calculator B,Office Supplies,Deira Store,155,76,71.39,107.23,136
+2025-06-01,2025-06,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,216,64,59.95,124.43,91
+2025-07-01,2025-07,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,58,14,406.32,690.36,7
+2025-07-01,2025-07,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,6
+2025-07-01,2025-07,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,24,10,396.48,653.4,19
+2025-07-01,2025-07,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,72,26,304.55,469.83,25
+2025-07-01,2025-07,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,46,16,268.67,403.82,20
+2025-07-01,2025-07,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,38,10,414.07,715.54,7
+2025-07-01,2025-07,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,18
+2025-07-01,2025-07,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,50,12,393.59,689.5,0
+2025-07-01,2025-07,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,7
+2025-07-01,2025-07,SKU-010,Laptop Stand A,Electronics,Deira Store,93,31,103.31,176.64,33
+2025-07-01,2025-07,SKU-011,Laptop Stand B,Electronics,Main Warehouse,105,38,87.89,146.84,53
+2025-07-01,2025-07,SKU-012,Laptop Stand C,Electronics,Main Warehouse,14,25,78.09,106.58,23
+2025-07-01,2025-07,SKU-013,Smart Watch A,Electronics,Sharjah Store,35,12,337.67,501.69,20
+2025-07-01,2025-07,SKU-014,Smart Watch B,Electronics,Sharjah Store,21,6,52.76,88.51,5
+2025-07-01,2025-07,SKU-015,Smart Watch C,Electronics,Main Warehouse,107,31,373.04,617.43,20
+2025-07-01,2025-07,SKU-016,Power Bank A,Electronics,Sharjah Store,101,45,149.49,230.79,70
+2025-07-01,2025-07,SKU-017,Power Bank B,Electronics,Sharjah Store,105,23,336.45,577.97,0
+2025-07-01,2025-07,SKU-018,Power Bank C,Electronics,Dubai Mall Store,69,22,133.93,184.87,17
+2025-07-01,2025-07,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,27
+2025-07-01,2025-07,SKU-020,Webcam B,Electronics,Dubai Mall Store,0,8,346.1,519.67,10
+2025-07-01,2025-07,SKU-021,Webcam C,Electronics,Main Warehouse,68,34,339.68,516.39,56
+2025-07-01,2025-07,SKU-022,Keyboard A,Electronics,Sharjah Store,82,24,78.07,136.48,18
+2025-07-01,2025-07,SKU-023,Keyboard B,Electronics,Sharjah Store,0,27,275.45,471.36,11
+2025-07-01,2025-07,SKU-024,Keyboard C,Electronics,Main Warehouse,37,18,74.45,127.58,36
+2025-07-01,2025-07,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,25,8,265.51,405.32,8
+2025-07-01,2025-07,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,73,28,290.11,465.79,40
+2025-07-01,2025-07,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,45,9,133.42,229.24,0
+2025-07-01,2025-07,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,0,10,55.61,104.82,4
+2025-07-01,2025-07,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,64,14,318.9,499.95,1
+2025-07-01,2025-07,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,84,25,51.39,75.26,20
+2025-07-01,2025-07,SKU-031,Blender A,Home & Kitchen,Sharjah Store,64,19,47.44,78.54,22
+2025-07-01,2025-07,SKU-032,Blender B,Home & Kitchen,Sharjah Store,0,24,191.18,295.93,10
+2025-07-01,2025-07,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,5,5,325.17,478.3,1
+2025-07-01,2025-07,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,45,17,203.41,348.8,20
+2025-07-01,2025-07,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,90,22,39.61,75.15,1
+2025-07-01,2025-07,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,94,30,337.43,492.45,43
+2025-07-01,2025-07,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,22,12,258.97,388.06,22
+2025-07-01,2025-07,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,69,18,313.64,549.83,17
+2025-07-01,2025-07,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,83,32,57.81,95.7,41
+2025-07-01,2025-07,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,23,8,61.69,108.8,12
+2025-07-01,2025-07,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,23
+2025-07-01,2025-07,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,98,33,337.13,495.35,49
+2025-07-01,2025-07,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,119,32,203.59,348.42,23
+2025-07-01,2025-07,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,21,8,63.62,108.8,11
+2025-07-01,2025-07,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,73,32,148.54,254.27,49
+2025-07-01,2025-07,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,45,13,253.18,459.52,10
+2025-07-01,2025-07,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,4
+2025-07-01,2025-07,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,0,10,104.97,152.33,9
+2025-07-01,2025-07,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,84,28,178.46,295.45,24
+2025-07-01,2025-07,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,41,20,59.11,120.22,37
+2025-07-01,2025-07,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,28,8,59.61,113.15,11
+2025-07-01,2025-07,SKU-052,Denim Jeans A,Clothing,Sharjah Store,47,19,117.14,234.03,23
+2025-07-01,2025-07,SKU-053,Denim Jeans B,Clothing,Deira Store,111,44,103.91,194.85,58
+2025-07-01,2025-07,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,61,18,163.65,384.34,23
+2025-07-01,2025-07,SKU-055,Hoodie A,Clothing,Main Warehouse,124,48,160.48,282.61,63
+2025-07-01,2025-07,SKU-056,Hoodie B,Clothing,Dubai Mall Store,76,33,155.69,302.66,44
+2025-07-01,2025-07,SKU-057,Hoodie C,Clothing,Dubai Mall Store,23,12,17.26,34.51,24
+2025-07-01,2025-07,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,20,8,90.58,215.37,12
+2025-07-01,2025-07,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,148,52,33.82,73.95,52
+2025-07-01,2025-07,SKU-060,Running Shoes C,Clothing,Main Warehouse,141,43,78.45,172.58,49
+2025-07-01,2025-07,SKU-061,Cap A,Clothing,Deira Store,47,14,53.21,99.25,15
+2025-07-01,2025-07,SKU-062,Cap B,Clothing,Dubai Mall Store,90,38,79.06,162.65,69
+2025-07-01,2025-07,SKU-063,Cap C,Clothing,Deira Store,99,34,143.05,331.59,61
+2025-07-01,2025-07,SKU-064,Summer Dress A,Clothing,Deira Store,130,56,122.48,291.53,86
+2025-07-01,2025-07,SKU-065,Summer Dress B,Clothing,Main Warehouse,179,59,53.21,106.1,60
+2025-07-01,2025-07,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,74,15,58.31,129.0,0
+2025-07-01,2025-07,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,22,8,68.35,155.93,10
+2025-07-01,2025-07,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,87,28,122.62,268.98,36
+2025-07-01,2025-07,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,116,43,98.14,233.65,71
+2025-07-01,2025-07,SKU-070,Socks Pack A,Clothing,Deira Store,116,34,39.76,83.55,43
+2025-07-01,2025-07,SKU-071,Socks Pack B,Clothing,Main Warehouse,226,60,140.85,242.13,59
+2025-07-01,2025-07,SKU-072,Socks Pack C,Clothing,Sharjah Store,0,18,142.41,259.24,10
+2025-07-01,2025-07,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,0,45,128.34,264.92,33
+2025-07-01,2025-07,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,39,15,11.39,24.83,24
+2025-07-01,2025-07,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,60,24,84.75,169.13,30
+2025-07-01,2025-07,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,196,53,19.91,34.09,2
+2025-07-01,2025-07,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,0,28,66.4,155.9,35
+2025-07-01,2025-07,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,91,33,128.21,316.2,49
+2025-07-01,2025-07,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,57,20,92.47,213.64,22
+2025-07-01,2025-07,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,0,41,127.28,255.07,45
+2025-07-01,2025-07,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,63
+2025-07-01,2025-07,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,0,67,77.54,141.72,81
+2025-07-01,2025-07,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,122,50,24.03,41.91,59
+2025-07-01,2025-07,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,55,19,17.62,30.65,19
+2025-07-01,2025-07,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,250,64,65.52,141.86,55
+2025-07-01,2025-07,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,46,17,61.31,136.54,31
+2025-07-01,2025-07,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,104,36,130.75,299.59,57
+2025-07-01,2025-07,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,53,16,134.2,345.83,1
+2025-07-01,2025-07,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,75,30,104.4,207.37,46
+2025-07-01,2025-07,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,69,16,101.47,246.94,0
+2025-07-01,2025-07,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,17
+2025-07-01,2025-07,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,55,28,77.75,186.87,51
+2025-07-01,2025-07,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,132,51,62.07,116.39,85
+2025-07-01,2025-07,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,48,19,116.55,239.86,33
+2025-07-01,2025-07,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,45,10,71.89,175.59,1
+2025-07-01,2025-07,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,0,38,27.76,72.08,25
+2025-07-01,2025-07,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,72,26,211.52,330.23,33
+2025-07-01,2025-07,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,46,15,104.2,178.06,21
+2025-07-01,2025-07,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,32,11,209.24,373.27,15
+2025-07-01,2025-07,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,84,24,163.11,257.5,30
+2025-07-01,2025-07,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,41,21,87.26,131.44,37
+2025-07-01,2025-07,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,51,20,88.65,171.6,27
+2025-07-01,2025-07,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,25,7,54.84,86.86,8
+2025-07-01,2025-07,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,72,25,59.37,115.88,37
+2025-07-01,2025-07,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,65,21,211.95,360.72,33
+2025-07-01,2025-07,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,38,14,213.28,410.17,20
+2025-07-01,2025-07,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,66,26,124.33,200.49,40
+2025-07-01,2025-07,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,17,6,46.56,89.12,6
+2025-07-01,2025-07,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,80,24,177.38,279.9,24
+2025-07-01,2025-07,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,110,30,90.47,167.66,30
+2025-07-01,2025-07,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,9,26,53.91,81.85,26
+2025-07-01,2025-07,SKU-112,Football A,Sports & Fitness,Main Warehouse,27,7,179.88,351.13,6
+2025-07-01,2025-07,SKU-113,Football B,Sports & Fitness,Sharjah Store,24,6,123.32,215.42,6
+2025-07-01,2025-07,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,28,8,38.68,75.5,7
+2025-07-01,2025-07,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,92,23,114.15,182.71,1
+2025-07-01,2025-07,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,42,9,176.06,285.58,0
+2025-07-01,2025-07,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,0,20,205.96,411.3,29
+2025-07-01,2025-07,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,55,27,40.76,77.11,46
+2025-07-01,2025-07,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,27,10,80.82,123.11,19
+2025-07-01,2025-07,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,65,26,206.82,311.74,30
+2025-07-01,2025-07,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,59,14,59.36,116.53,1
+2025-07-01,2025-07,SKU-122,Notebook Pack B,Office Supplies,Deira Store,54,12,83.46,125.61,2
+2025-07-01,2025-07,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,61,36,28.5,56.96,80
+2025-07-01,2025-07,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,176,64,82.24,177.52,67
+2025-07-01,2025-07,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,0,33,29.83,52.16,18
+2025-07-01,2025-07,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,5,74,36.28,68.25,88
+2025-07-01,2025-07,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,112,26,33.04,55.55,1
+2025-07-01,2025-07,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,137,41,88.92,168.85,52
+2025-07-01,2025-07,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,174,50,21.76,45.84,1
+2025-07-01,2025-07,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,138,32,12.2,21.6,2
+2025-07-01,2025-07,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,39,23,12.36,23.13,51
+2025-07-01,2025-07,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,101,45,74.27,123.58,72
+2025-07-01,2025-07,SKU-133,Stapler A,Office Supplies,Main Warehouse,0,22,79.48,149.88,11
+2025-07-01,2025-07,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,40
+2025-07-01,2025-07,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,86
+2025-07-01,2025-07,SKU-136,File Folders A,Office Supplies,Sharjah Store,249,67,53.69,87.32,54
+2025-07-01,2025-07,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,25
+2025-07-01,2025-07,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,150,35,76.5,164.79,0
+2025-07-01,2025-07,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,47,12,45.33,96.38,4
+2025-07-01,2025-07,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,49,16,25.0,42.27,24
+2025-07-01,2025-07,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,76,31,77.91,155.4,38
+2025-07-01,2025-07,SKU-142,Calculator A,Office Supplies,Sharjah Store,307,76,25.26,50.88,0
+2025-07-01,2025-07,SKU-143,Calculator B,Office Supplies,Deira Store,284,76,71.39,107.23,61
+2025-07-01,2025-07,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,133,64,59.95,124.43,99
+2025-08-01,2025-08,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,61,14,406.32,690.36,8
+2025-08-01,2025-08,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,2
+2025-08-01,2025-08,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,24,10,396.48,653.4,14
+2025-08-01,2025-08,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,83,26,304.55,469.83,37
+2025-08-01,2025-08,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,56,16,268.67,403.82,21
+2025-08-01,2025-08,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,27,10,414.07,715.54,11
+2025-08-01,2025-08,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,22
+2025-08-01,2025-08,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,49,12,393.59,689.5,1
+2025-08-01,2025-08,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,9
+2025-08-01,2025-08,SKU-010,Laptop Stand A,Electronics,Deira Store,96,31,103.31,176.64,47
+2025-08-01,2025-08,SKU-011,Laptop Stand B,Electronics,Main Warehouse,115,38,87.89,146.84,35
+2025-08-01,2025-08,SKU-012,Laptop Stand C,Electronics,Main Warehouse,0,25,78.09,106.58,30
+2025-08-01,2025-08,SKU-013,Smart Watch A,Electronics,Sharjah Store,43,12,337.67,501.69,10
+2025-08-01,2025-08,SKU-014,Smart Watch B,Electronics,Sharjah Store,21,6,52.76,88.51,5
+2025-08-01,2025-08,SKU-015,Smart Watch C,Electronics,Main Warehouse,69,31,373.04,617.43,42
+2025-08-01,2025-08,SKU-016,Power Bank A,Electronics,Sharjah Store,162,45,149.49,230.79,44
+2025-08-01,2025-08,SKU-017,Power Bank B,Electronics,Sharjah Store,105,23,336.45,577.97,0
+2025-08-01,2025-08,SKU-018,Power Bank C,Electronics,Dubai Mall Store,65,22,133.93,184.87,27
+2025-08-01,2025-08,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,18
+2025-08-01,2025-08,SKU-020,Webcam B,Electronics,Dubai Mall Store,5,8,346.1,519.67,1
+2025-08-01,2025-08,SKU-021,Webcam C,Electronics,Main Warehouse,74,34,339.68,516.39,59
+2025-08-01,2025-08,SKU-022,Keyboard A,Electronics,Sharjah Store,71,24,78.07,136.48,25
+2025-08-01,2025-08,SKU-023,Keyboard B,Electronics,Sharjah Store,0,27,275.45,471.36,39
+2025-08-01,2025-08,SKU-024,Keyboard C,Electronics,Main Warehouse,48,18,74.45,127.58,28
+2025-08-01,2025-08,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,17,8,265.51,405.32,13
+2025-08-01,2025-08,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,60,28,290.11,465.79,44
+2025-08-01,2025-08,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,44,9,133.42,229.24,1
+2025-08-01,2025-08,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,0,10,55.61,104.82,13
+2025-08-01,2025-08,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,64,14,318.9,499.95,0
+2025-08-01,2025-08,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,79,25,51.39,75.26,33
+2025-08-01,2025-08,SKU-031,Blender A,Home & Kitchen,Sharjah Store,46,19,47.44,78.54,35
+2025-08-01,2025-08,SKU-032,Blender B,Home & Kitchen,Sharjah Store,0,24,191.18,295.93,16
+2025-08-01,2025-08,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,0,5,325.17,478.3,8
+2025-08-01,2025-08,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,53,17,203.41,348.8,23
+2025-08-01,2025-08,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,89,22,39.61,75.15,1
+2025-08-01,2025-08,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,47,30,337.43,492.45,64
+2025-08-01,2025-08,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,45,12,258.97,388.06,12
+2025-08-01,2025-08,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,44,18,313.64,549.83,25
+2025-08-01,2025-08,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,109,32,57.81,95.7,20
+2025-08-01,2025-08,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,28,8,61.69,108.8,9
+2025-08-01,2025-08,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,16
+2025-08-01,2025-08,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,85,33,337.13,495.35,62
+2025-08-01,2025-08,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,103,32,203.59,348.42,36
+2025-08-01,2025-08,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,30,8,63.62,108.8,6
+2025-08-01,2025-08,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,112,32,148.54,254.27,22
+2025-08-01,2025-08,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,48,13,253.18,459.52,5
+2025-08-01,2025-08,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,5
+2025-08-01,2025-08,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,2,10,104.97,152.33,13
+2025-08-01,2025-08,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,51,28,178.46,295.45,55
+2025-08-01,2025-08,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,52,20,59.11,120.22,28
+2025-08-01,2025-08,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,26,8,59.61,113.15,9
+2025-08-01,2025-08,SKU-052,Denim Jeans A,Clothing,Sharjah Store,46,19,117.14,234.03,22
+2025-08-01,2025-08,SKU-053,Denim Jeans B,Clothing,Deira Store,112,44,103.91,194.85,63
+2025-08-01,2025-08,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,49,18,163.65,384.34,22
+2025-08-01,2025-08,SKU-055,Hoodie A,Clothing,Main Warehouse,113,48,160.48,282.61,72
+2025-08-01,2025-08,SKU-056,Hoodie B,Clothing,Dubai Mall Store,120,33,155.69,302.66,32
+2025-08-01,2025-08,SKU-057,Hoodie C,Clothing,Dubai Mall Store,47,12,17.26,34.51,7
+2025-08-01,2025-08,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,24,8,90.58,215.37,16
+2025-08-01,2025-08,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,165,52,33.82,73.95,73
+2025-08-01,2025-08,SKU-060,Running Shoes C,Clothing,Main Warehouse,128,43,78.45,172.58,53
+2025-08-01,2025-08,SKU-061,Cap A,Clothing,Deira Store,49,14,53.21,99.25,18
+2025-08-01,2025-08,SKU-062,Cap B,Clothing,Dubai Mall Store,84,38,79.06,162.65,65
+2025-08-01,2025-08,SKU-063,Cap C,Clothing,Deira Store,71,34,143.05,331.59,72
+2025-08-01,2025-08,SKU-064,Summer Dress A,Clothing,Deira Store,146,56,122.48,291.53,72
+2025-08-01,2025-08,SKU-065,Summer Dress B,Clothing,Main Warehouse,161,59,53.21,106.1,93
+2025-08-01,2025-08,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,74,15,58.31,129.0,0
+2025-08-01,2025-08,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,22,8,68.35,155.93,13
+2025-08-01,2025-08,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,76,28,122.62,268.98,28
+2025-08-01,2025-08,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,66,43,98.14,233.65,87
+2025-08-01,2025-08,SKU-070,Socks Pack A,Clothing,Deira Store,122,34,39.76,83.55,43
+2025-08-01,2025-08,SKU-071,Socks Pack B,Clothing,Main Warehouse,121,60,140.85,242.13,105
+2025-08-01,2025-08,SKU-072,Socks Pack C,Clothing,Sharjah Store,6,18,142.41,259.24,16
+2025-08-01,2025-08,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,0,45,128.34,264.92,18
+2025-08-01,2025-08,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,31,15,11.39,24.83,30
+2025-08-01,2025-08,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,74,24,84.75,169.13,28
+2025-08-01,2025-08,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,202,53,19.91,34.09,35
+2025-08-01,2025-08,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,0,28,66.4,155.9,20
+2025-08-01,2025-08,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,96,33,128.21,316.2,55
+2025-08-01,2025-08,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,47,20,92.47,213.64,27
+2025-08-01,2025-08,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,0,41,127.28,255.07,26
+2025-08-01,2025-08,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,33
+2025-08-01,2025-08,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,1,67,77.54,141.72,87
+2025-08-01,2025-08,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,134,50,24.03,41.91,69
+2025-08-01,2025-08,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,46,19,17.62,30.65,33
+2025-08-01,2025-08,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,168,64,65.52,141.86,82
+2025-08-01,2025-08,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,65,17,61.31,136.54,14
+2025-08-01,2025-08,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,106,36,130.75,299.59,40
+2025-08-01,2025-08,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,53,16,134.2,345.83,0
+2025-08-01,2025-08,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,89,30,104.4,207.37,53
+2025-08-01,2025-08,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,69,16,101.47,246.94,0
+2025-08-01,2025-08,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,31
+2025-08-01,2025-08,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,95,28,77.75,186.87,10
+2025-08-01,2025-08,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,142,51,62.07,116.39,68
+2025-08-01,2025-08,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,45,19,116.55,239.86,30
+2025-08-01,2025-08,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,45,10,71.89,175.59,0
+2025-08-01,2025-08,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,0,38,27.76,72.08,15
+2025-08-01,2025-08,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,90,26,211.52,330.23,34
+2025-08-01,2025-08,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,43,15,104.2,178.06,18
+2025-08-01,2025-08,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,36,11,209.24,373.27,8
+2025-08-01,2025-08,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,61,24,163.11,257.5,47
+2025-08-01,2025-08,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,73,21,87.26,131.44,20
+2025-08-01,2025-08,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,47,20,88.65,171.6,32
+2025-08-01,2025-08,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,21,7,54.84,86.86,8
+2025-08-01,2025-08,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,77,25,59.37,115.88,34
+2025-08-01,2025-08,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,47,21,211.95,360.72,30
+2025-08-01,2025-08,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,38,14,213.28,410.17,28
+2025-08-01,2025-08,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,83,26,124.33,200.49,39
+2025-08-01,2025-08,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,16,6,46.56,89.12,8
+2025-08-01,2025-08,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,56,24,177.38,279.9,46
+2025-08-01,2025-08,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,98,30,90.47,167.66,42
+2025-08-01,2025-08,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,1,26,53.91,81.85,35
+2025-08-01,2025-08,SKU-112,Football A,Sports & Fitness,Main Warehouse,16,7,179.88,351.13,15
+2025-08-01,2025-08,SKU-113,Football B,Sports & Fitness,Sharjah Store,13,6,123.32,215.42,13
+2025-08-01,2025-08,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,21,8,38.68,75.5,10
+2025-08-01,2025-08,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,92,23,114.15,182.71,0
+2025-08-01,2025-08,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,42,9,176.06,285.58,0
+2025-08-01,2025-08,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,0,20,205.96,411.3,11
+2025-08-01,2025-08,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,67,27,40.76,77.11,50
+2025-08-01,2025-08,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,24,10,80.82,123.11,17
+2025-08-01,2025-08,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,72,26,206.82,311.74,30
+2025-08-01,2025-08,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,58,14,59.36,116.53,1
+2025-08-01,2025-08,SKU-122,Notebook Pack B,Office Supplies,Deira Store,54,12,83.46,125.61,0
+2025-08-01,2025-08,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,115,36,28.5,56.96,42
+2025-08-01,2025-08,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,141,64,82.24,177.52,120
+2025-08-01,2025-08,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,16,33,29.83,52.16,23
+2025-08-01,2025-08,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,96
+2025-08-01,2025-08,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,112,26,33.04,55.55,0
+2025-08-01,2025-08,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,88,41,88.92,168.85,85
+2025-08-01,2025-08,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,173,50,21.76,45.84,1
+2025-08-01,2025-08,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,138,32,12.2,21.6,0
+2025-08-01,2025-08,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,63,23,12.36,23.13,32
+2025-08-01,2025-08,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,162,45,74.27,123.58,46
+2025-08-01,2025-08,SKU-133,Stapler A,Office Supplies,Main Warehouse,0,22,79.48,149.88,9
+2025-08-01,2025-08,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,37
+2025-08-01,2025-08,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,16,63,30.03,48.43,77
+2025-08-01,2025-08,SKU-136,File Folders A,Office Supplies,Sharjah Store,200,67,53.69,87.32,83
+2025-08-01,2025-08,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,27
+2025-08-01,2025-08,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,149,35,76.5,164.79,1
+2025-08-01,2025-08,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,34,12,45.33,96.38,24
+2025-08-01,2025-08,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,43,16,25.0,42.27,25
+2025-08-01,2025-08,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,105,31,77.91,155.4,36
+2025-08-01,2025-08,SKU-142,Calculator A,Office Supplies,Sharjah Store,307,76,25.26,50.88,0
+2025-08-01,2025-08,SKU-143,Calculator B,Office Supplies,Deira Store,181,76,71.39,107.23,103
+2025-08-01,2025-08,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,173,64,59.95,124.43,78
+2025-09-01,2025-09,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,49,14,406.32,690.36,12
+2025-09-01,2025-09,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,5
+2025-09-01,2025-09,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,31,10,396.48,653.4,13
+2025-09-01,2025-09,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,83,26,304.55,469.83,31
+2025-09-01,2025-09,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,53,16,268.67,403.82,21
+2025-09-01,2025-09,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,31,10,414.07,715.54,14
+2025-09-01,2025-09,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,21
+2025-09-01,2025-09,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,49,12,393.59,689.5,0
+2025-09-01,2025-09,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,19
+2025-09-01,2025-09,SKU-010,Laptop Stand A,Electronics,Deira Store,85,31,103.31,176.64,40
+2025-09-01,2025-09,SKU-011,Laptop Stand B,Electronics,Main Warehouse,129,38,87.89,146.84,41
+2025-09-01,2025-09,SKU-012,Laptop Stand C,Electronics,Main Warehouse,3,25,78.09,106.58,34
+2025-09-01,2025-09,SKU-013,Smart Watch A,Electronics,Sharjah Store,28,12,337.67,501.69,21
+2025-09-01,2025-09,SKU-014,Smart Watch B,Electronics,Sharjah Store,15,6,52.76,88.51,8
+2025-09-01,2025-09,SKU-015,Smart Watch C,Electronics,Main Warehouse,117,31,373.04,617.43,26
+2025-09-01,2025-09,SKU-016,Power Bank A,Electronics,Sharjah Store,128,45,149.49,230.79,58
+2025-09-01,2025-09,SKU-017,Power Bank B,Electronics,Sharjah Store,103,23,336.45,577.97,2
+2025-09-01,2025-09,SKU-018,Power Bank C,Electronics,Dubai Mall Store,59,22,133.93,184.87,32
+2025-09-01,2025-09,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,31
+2025-09-01,2025-09,SKU-020,Webcam B,Electronics,Dubai Mall Store,0,8,346.1,519.67,9
+2025-09-01,2025-09,SKU-021,Webcam C,Electronics,Main Warehouse,87,34,339.68,516.39,37
+2025-09-01,2025-09,SKU-022,Keyboard A,Electronics,Sharjah Store,61,24,78.07,136.48,37
+2025-09-01,2025-09,SKU-023,Keyboard B,Electronics,Sharjah Store,0,27,275.45,471.36,10
+2025-09-01,2025-09,SKU-024,Keyboard C,Electronics,Main Warehouse,28,18,74.45,127.58,36
+2025-09-01,2025-09,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,31,8,265.51,405.32,5
+2025-09-01,2025-09,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,72,28,290.11,465.79,54
+2025-09-01,2025-09,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,41,9,133.42,229.24,3
+2025-09-01,2025-09,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,0,10,55.61,104.82,11
+2025-09-01,2025-09,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,64,14,318.9,499.95,0
+2025-09-01,2025-09,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,79,25,51.39,75.26,38
+2025-09-01,2025-09,SKU-031,Blender A,Home & Kitchen,Sharjah Store,51,19,47.44,78.54,31
+2025-09-01,2025-09,SKU-032,Blender B,Home & Kitchen,Sharjah Store,5,24,191.18,295.93,30
+2025-09-01,2025-09,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,0,5,325.17,478.3,3
+2025-09-01,2025-09,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,47,17,203.41,348.8,33
+2025-09-01,2025-09,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,89,22,39.61,75.15,0
+2025-09-01,2025-09,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,121,30,337.43,492.45,26
+2025-09-01,2025-09,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,31,12,258.97,388.06,14
+2025-09-01,2025-09,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,57,18,313.64,549.83,20
+2025-09-01,2025-09,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,109,32,57.81,95.7,35
+2025-09-01,2025-09,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,11,8,61.69,108.8,19
+2025-09-01,2025-09,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,14
+2025-09-01,2025-09,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,85,33,337.13,495.35,62
+2025-09-01,2025-09,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,89,32,203.59,348.42,48
+2025-09-01,2025-09,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,22,8,63.62,108.8,8
+2025-09-01,2025-09,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,95,32,148.54,254.27,52
+2025-09-01,2025-09,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,29,13,253.18,459.52,19
+2025-09-01,2025-09,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,18
+2025-09-01,2025-09,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,0,10,104.97,152.33,6
+2025-09-01,2025-09,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,65,28,178.46,295.45,49
+2025-09-01,2025-09,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,66,20,59.11,120.22,27
+2025-09-01,2025-09,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,20,8,59.61,113.15,12
+2025-09-01,2025-09,SKU-052,Denim Jeans A,Clothing,Sharjah Store,61,19,117.14,234.03,24
+2025-09-01,2025-09,SKU-053,Denim Jeans B,Clothing,Deira Store,118,44,103.91,194.85,61
+2025-09-01,2025-09,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,55,18,163.65,384.34,33
+2025-09-01,2025-09,SKU-055,Hoodie A,Clothing,Main Warehouse,121,48,160.48,282.61,56
+2025-09-01,2025-09,SKU-056,Hoodie B,Clothing,Dubai Mall Store,96,33,155.69,302.66,57
+2025-09-01,2025-09,SKU-057,Hoodie C,Clothing,Dubai Mall Store,29,12,17.26,34.51,24
+2025-09-01,2025-09,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,32,8,90.58,215.37,6
+2025-09-01,2025-09,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,167,52,33.82,73.95,65
+2025-09-01,2025-09,SKU-060,Running Shoes C,Clothing,Main Warehouse,155,43,78.45,172.58,41
+2025-09-01,2025-09,SKU-061,Cap A,Clothing,Deira Store,45,14,53.21,99.25,19
+2025-09-01,2025-09,SKU-062,Cap B,Clothing,Dubai Mall Store,101,38,79.06,162.65,47
+2025-09-01,2025-09,SKU-063,Cap C,Clothing,Deira Store,82,34,143.05,331.59,58
+2025-09-01,2025-09,SKU-064,Summer Dress A,Clothing,Deira Store,126,56,122.48,291.53,75
+2025-09-01,2025-09,SKU-065,Summer Dress B,Clothing,Main Warehouse,186,59,53.21,106.1,85
+2025-09-01,2025-09,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,73,15,58.31,129.0,1
+2025-09-01,2025-09,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,22,8,68.35,155.93,16
+2025-09-01,2025-09,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,76,28,122.62,268.98,25
+2025-09-01,2025-09,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,91,43,98.14,233.65,70
+2025-09-01,2025-09,SKU-070,Socks Pack A,Clothing,Deira Store,92,34,39.76,83.55,59
+2025-09-01,2025-09,SKU-071,Socks Pack B,Clothing,Main Warehouse,202,60,140.85,242.13,65
+2025-09-01,2025-09,SKU-072,Socks Pack C,Clothing,Sharjah Store,0,18,142.41,259.24,27
+2025-09-01,2025-09,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,0,45,128.34,264.92,21
+2025-09-01,2025-09,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,27,15,11.39,24.83,30
+2025-09-01,2025-09,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,75,24,84.75,169.13,41
+2025-09-01,2025-09,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,105,53,19.91,34.09,98
+2025-09-01,2025-09,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,5,28,66.4,155.9,27
+2025-09-01,2025-09,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,93,33,128.21,316.2,44
+2025-09-01,2025-09,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,66,20,92.47,213.64,26
+2025-09-01,2025-09,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,24,41,127.28,255.07,31
+2025-09-01,2025-09,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,60
+2025-09-01,2025-09,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,25,67,77.54,141.72,59
+2025-09-01,2025-09,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,173,50,24.03,41.91,63
+2025-09-01,2025-09,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,65,19,17.62,30.65,17
+2025-09-01,2025-09,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,209,64,65.52,141.86,97
+2025-09-01,2025-09,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,31,17,61.31,136.54,36
+2025-09-01,2025-09,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,108,36,130.75,299.59,62
+2025-09-01,2025-09,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,53,16,134.2,345.83,0
+2025-09-01,2025-09,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,66,30,104.4,207.37,44
+2025-09-01,2025-09,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,69,16,101.47,246.94,0
+2025-09-01,2025-09,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,33
+2025-09-01,2025-09,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,92,28,77.75,186.87,28
+2025-09-01,2025-09,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,198,51,62.07,116.39,48
+2025-09-01,2025-09,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,49,19,116.55,239.86,19
+2025-09-01,2025-09,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,45,10,71.89,175.59,0
+2025-09-01,2025-09,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,0,38,27.76,72.08,16
+2025-09-01,2025-09,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,76,26,211.52,330.23,40
+2025-09-01,2025-09,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,39,15,104.2,178.06,25
+2025-09-01,2025-09,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,32,11,209.24,373.27,20
+2025-09-01,2025-09,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,79,24,163.11,257.5,21
+2025-09-01,2025-09,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,42,21,87.26,131.44,33
+2025-09-01,2025-09,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,75,20,88.65,171.6,19
+2025-09-01,2025-09,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,13,7,54.84,86.86,15
+2025-09-01,2025-09,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,64,25,59.37,115.88,50
+2025-09-01,2025-09,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,57,21,211.95,360.72,36
+2025-09-01,2025-09,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,36,14,213.28,410.17,19
+2025-09-01,2025-09,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,78,26,124.33,200.49,22
+2025-09-01,2025-09,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,20,6,46.56,89.12,4
+2025-09-01,2025-09,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,86,24,177.38,279.9,25
+2025-09-01,2025-09,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,97,30,90.47,167.66,31
+2025-09-01,2025-09,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,0,26,53.91,81.85,22
+2025-09-01,2025-09,SKU-112,Football A,Sports & Fitness,Main Warehouse,17,7,179.88,351.13,10
+2025-09-01,2025-09,SKU-113,Football B,Sports & Fitness,Sharjah Store,25,6,123.32,215.42,4
+2025-09-01,2025-09,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,25,8,38.68,75.5,13
+2025-09-01,2025-09,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,91,23,114.15,182.71,1
+2025-09-01,2025-09,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,42,9,176.06,285.58,0
+2025-09-01,2025-09,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,3,20,205.96,411.3,24
+2025-09-01,2025-09,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,49,27,40.76,77.11,49
+2025-09-01,2025-09,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,29,10,80.82,123.11,13
+2025-09-01,2025-09,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,75,26,206.82,311.74,30
+2025-09-01,2025-09,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,58,14,59.36,116.53,0
+2025-09-01,2025-09,SKU-122,Notebook Pack B,Office Supplies,Deira Store,54,12,83.46,125.61,0
+2025-09-01,2025-09,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,127,36,28.5,56.96,35
+2025-09-01,2025-09,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,95,64,82.24,177.52,148
+2025-09-01,2025-09,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,0,33,29.83,52.16,40
+2025-09-01,2025-09,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,98
+2025-09-01,2025-09,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,112,26,33.04,55.55,0
+2025-09-01,2025-09,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,93,41,88.92,168.85,69
+2025-09-01,2025-09,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,173,50,21.76,45.84,0
+2025-09-01,2025-09,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,138,32,12.2,21.6,0
+2025-09-01,2025-09,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,80,23,12.36,23.13,28
+2025-09-01,2025-09,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,65,45,74.27,123.58,101
+2025-09-01,2025-09,SKU-133,Stapler A,Office Supplies,Main Warehouse,0,22,79.48,149.88,32
+2025-09-01,2025-09,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,83
+2025-09-01,2025-09,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,39
+2025-09-01,2025-09,SKU-136,File Folders A,Office Supplies,Sharjah Store,195,67,53.69,87.32,57
+2025-09-01,2025-09,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,54
+2025-09-01,2025-09,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,149,35,76.5,164.79,0
+2025-09-01,2025-09,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,35,12,45.33,96.38,13
+2025-09-01,2025-09,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,41,16,25.0,42.27,21
+2025-09-01,2025-09,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,102,31,77.91,155.4,41
+2025-09-01,2025-09,SKU-142,Calculator A,Office Supplies,Sharjah Store,305,76,25.26,50.88,2
+2025-09-01,2025-09,SKU-143,Calculator B,Office Supplies,Deira Store,205,76,71.39,107.23,101
+2025-09-01,2025-09,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,149,64,59.95,124.43,81
+2025-10-01,2025-10,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,30,14,406.32,690.36,22
+2025-10-01,2025-10,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,8
+2025-10-01,2025-10,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,26,10,396.48,653.4,16
+2025-10-01,2025-10,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,93,26,304.55,469.83,17
+2025-10-01,2025-10,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,48,16,268.67,403.82,24
+2025-10-01,2025-10,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,30,10,414.07,715.54,12
+2025-10-01,2025-10,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,17
+2025-10-01,2025-10,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,49,12,393.59,689.5,0
+2025-10-01,2025-10,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,17
+2025-10-01,2025-10,SKU-010,Laptop Stand A,Electronics,Deira Store,92,31,103.31,176.64,46
+2025-10-01,2025-10,SKU-011,Laptop Stand B,Electronics,Main Warehouse,57,38,87.89,146.84,81
+2025-10-01,2025-10,SKU-012,Laptop Stand C,Electronics,Main Warehouse,0,25,78.09,106.58,19
+2025-10-01,2025-10,SKU-013,Smart Watch A,Electronics,Sharjah Store,46,12,337.67,501.69,7
+2025-10-01,2025-10,SKU-014,Smart Watch B,Electronics,Sharjah Store,19,6,52.76,88.51,4
+2025-10-01,2025-10,SKU-015,Smart Watch C,Electronics,Main Warehouse,94,31,373.04,617.43,37
+2025-10-01,2025-10,SKU-016,Power Bank A,Electronics,Sharjah Store,168,45,149.49,230.79,17
+2025-10-01,2025-10,SKU-017,Power Bank B,Electronics,Sharjah Store,101,23,336.45,577.97,2
+2025-10-01,2025-10,SKU-018,Power Bank C,Electronics,Dubai Mall Store,50,22,133.93,184.87,32
+2025-10-01,2025-10,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,31
+2025-10-01,2025-10,SKU-020,Webcam B,Electronics,Dubai Mall Store,0,8,346.1,519.67,9
+2025-10-01,2025-10,SKU-021,Webcam C,Electronics,Main Warehouse,89,34,339.68,516.39,41
+2025-10-01,2025-10,SKU-022,Keyboard A,Electronics,Sharjah Store,55,24,78.07,136.48,33
+2025-10-01,2025-10,SKU-023,Keyboard B,Electronics,Sharjah Store,0,27,275.45,471.36,30
+2025-10-01,2025-10,SKU-024,Keyboard C,Electronics,Main Warehouse,54,18,74.45,127.58,26
+2025-10-01,2025-10,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,24,8,265.51,405.32,11
+2025-10-01,2025-10,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,76,28,290.11,465.79,47
+2025-10-01,2025-10,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,41,9,133.42,229.24,0
+2025-10-01,2025-10,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,0,10,55.61,104.82,15
+2025-10-01,2025-10,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,64,14,318.9,499.95,0
+2025-10-01,2025-10,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,59,25,51.39,75.26,41
+2025-10-01,2025-10,SKU-031,Blender A,Home & Kitchen,Sharjah Store,55,19,47.44,78.54,24
+2025-10-01,2025-10,SKU-032,Blender B,Home & Kitchen,Sharjah Store,0,24,191.18,295.93,25
+2025-10-01,2025-10,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,0,5,325.17,478.3,1
+2025-10-01,2025-10,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,52,17,203.41,348.8,19
+2025-10-01,2025-10,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,89,22,39.61,75.15,0
+2025-10-01,2025-10,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,60,30,337.43,492.45,78
+2025-10-01,2025-10,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,35,12,258.97,388.06,14
+2025-10-01,2025-10,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,49,18,313.64,549.83,26
+2025-10-01,2025-10,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,91,32,57.81,95.7,51
+2025-10-01,2025-10,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,28,8,61.69,108.8,6
+2025-10-01,2025-10,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,15
+2025-10-01,2025-10,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,92,33,337.13,495.35,53
+2025-10-01,2025-10,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,96,32,203.59,348.42,38
+2025-10-01,2025-10,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,29,8,63.62,108.8,7
+2025-10-01,2025-10,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,133,32,148.54,254.27,20
+2025-10-01,2025-10,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,42,13,253.18,459.52,19
+2025-10-01,2025-10,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,17
+2025-10-01,2025-10,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,1,10,104.97,152.33,12
+2025-10-01,2025-10,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,78,28,178.46,295.45,34
+2025-10-01,2025-10,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,45,20,59.11,120.22,31
+2025-10-01,2025-10,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,20,8,59.61,113.15,10
+2025-10-01,2025-10,SKU-052,Denim Jeans A,Clothing,Sharjah Store,41,19,117.14,234.03,29
+2025-10-01,2025-10,SKU-053,Denim Jeans B,Clothing,Deira Store,95,44,103.91,194.85,71
+2025-10-01,2025-10,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,42,18,163.65,384.34,24
+2025-10-01,2025-10,SKU-055,Hoodie A,Clothing,Main Warehouse,151,48,160.48,282.61,50
+2025-10-01,2025-10,SKU-056,Hoodie B,Clothing,Dubai Mall Store,68,33,155.69,302.66,58
+2025-10-01,2025-10,SKU-057,Hoodie C,Clothing,Dubai Mall Store,33,12,17.26,34.51,25
+2025-10-01,2025-10,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,17,8,90.58,215.37,16
+2025-10-01,2025-10,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,151,52,33.82,73.95,63
+2025-10-01,2025-10,SKU-060,Running Shoes C,Clothing,Main Warehouse,140,43,78.45,172.58,61
+2025-10-01,2025-10,SKU-061,Cap A,Clothing,Deira Store,32,14,53.21,99.25,34
+2025-10-01,2025-10,SKU-062,Cap B,Clothing,Dubai Mall Store,108,38,79.06,162.65,54
+2025-10-01,2025-10,SKU-063,Cap C,Clothing,Deira Store,66,34,143.05,331.59,77
+2025-10-01,2025-10,SKU-064,Summer Dress A,Clothing,Deira Store,142,56,122.48,291.53,98
+2025-10-01,2025-10,SKU-065,Summer Dress B,Clothing,Main Warehouse,159,59,53.21,106.1,101
+2025-10-01,2025-10,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,73,15,58.31,129.0,0
+2025-10-01,2025-10,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,24,8,68.35,155.93,8
+2025-10-01,2025-10,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,79,28,122.62,268.98,49
+2025-10-01,2025-10,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,90,43,98.14,233.65,100
+2025-10-01,2025-10,SKU-070,Socks Pack A,Clothing,Deira Store,80,34,39.76,83.55,66
+2025-10-01,2025-10,SKU-071,Socks Pack B,Clothing,Main Warehouse,197,60,140.85,242.13,80
+2025-10-01,2025-10,SKU-072,Socks Pack C,Clothing,Sharjah Store,0,18,142.41,259.24,10
+2025-10-01,2025-10,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,13,45,128.34,264.92,49
+2025-10-01,2025-10,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,43,15,11.39,24.83,18
+2025-10-01,2025-10,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,95,24,84.75,169.13,19
+2025-10-01,2025-10,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,166,53,19.91,34.09,71
+2025-10-01,2025-10,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,0,28,66.4,155.9,40
+2025-10-01,2025-10,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,80,33,128.21,316.2,44
+2025-10-01,2025-10,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,54,20,92.47,213.64,35
+2025-10-01,2025-10,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,5,41,127.28,255.07,39
+2025-10-01,2025-10,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,38
+2025-10-01,2025-10,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,0,67,77.54,141.72,93
+2025-10-01,2025-10,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,168,50,24.03,41.91,70
+2025-10-01,2025-10,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,42,19,17.62,30.65,27
+2025-10-01,2025-10,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,161,64,65.52,141.86,86
+2025-10-01,2025-10,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,39,17,61.31,136.54,28
+2025-10-01,2025-10,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,122,36,130.75,299.59,45
+2025-10-01,2025-10,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,53,16,134.2,345.83,0
+2025-10-01,2025-10,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,80,30,104.4,207.37,52
+2025-10-01,2025-10,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,69,16,101.47,246.94,0
+2025-10-01,2025-10,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,36
+2025-10-01,2025-10,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,59,28,77.75,186.87,49
+2025-10-01,2025-10,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,102,51,62.07,116.39,106
+2025-10-01,2025-10,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,55,19,116.55,239.86,30
+2025-10-01,2025-10,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,44,10,71.89,175.59,1
+2025-10-01,2025-10,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,2,38,27.76,72.08,46
+2025-10-01,2025-10,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,63,26,211.52,330.23,39
+2025-10-01,2025-10,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,52,15,104.2,178.06,21
+2025-10-01,2025-10,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,32,11,209.24,373.27,15
+2025-10-01,2025-10,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,72,24,163.11,257.5,29
+2025-10-01,2025-10,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,57,21,87.26,131.44,28
+2025-10-01,2025-10,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,61,20,88.65,171.6,36
+2025-10-01,2025-10,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,13,7,54.84,86.86,20
+2025-10-01,2025-10,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,77,25,59.37,115.88,32
+2025-10-01,2025-10,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,62,21,211.95,360.72,25
+2025-10-01,2025-10,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,34,14,213.28,410.17,19
+2025-10-01,2025-10,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,55,26,124.33,200.49,52
+2025-10-01,2025-10,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,20,6,46.56,89.12,7
+2025-10-01,2025-10,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,83,24,177.38,279.9,29
+2025-10-01,2025-10,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,61,30,90.47,167.66,52
+2025-10-01,2025-10,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,0,26,53.91,81.85,30
+2025-10-01,2025-10,SKU-112,Football A,Sports & Fitness,Main Warehouse,27,7,179.88,351.13,4
+2025-10-01,2025-10,SKU-113,Football B,Sports & Fitness,Sharjah Store,16,6,123.32,215.42,14
+2025-10-01,2025-10,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,18,8,38.68,75.5,14
+2025-10-01,2025-10,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,91,23,114.15,182.71,0
+2025-10-01,2025-10,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,42,9,176.06,285.58,0
+2025-10-01,2025-10,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,0,20,205.96,411.3,23
+2025-10-01,2025-10,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,80,27,40.76,77.11,25
+2025-10-01,2025-10,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,29,10,80.82,123.11,16
+2025-10-01,2025-10,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,79,26,206.82,311.74,29
+2025-10-01,2025-10,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,57,14,59.36,116.53,1
+2025-10-01,2025-10,SKU-122,Notebook Pack B,Office Supplies,Deira Store,53,12,83.46,125.61,1
+2025-10-01,2025-10,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,110,36,28.5,56.96,27
+2025-10-01,2025-10,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,157,64,82.24,177.52,102
+2025-10-01,2025-10,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,0,33,29.83,52.16,40
+2025-10-01,2025-10,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,82
+2025-10-01,2025-10,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,112,26,33.04,55.55,0
+2025-10-01,2025-10,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,94,41,88.92,168.85,51
+2025-10-01,2025-10,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,173,50,21.76,45.84,0
+2025-10-01,2025-10,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,137,32,12.2,21.6,1
+2025-10-01,2025-10,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,54,23,12.36,23.13,43
+2025-10-01,2025-10,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,131,45,74.27,123.58,72
+2025-10-01,2025-10,SKU-133,Stapler A,Office Supplies,Main Warehouse,0,22,79.48,149.88,8
+2025-10-01,2025-10,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,95
+2025-10-01,2025-10,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,22
+2025-10-01,2025-10,SKU-136,File Folders A,Office Supplies,Sharjah Store,92,67,53.69,87.32,153
+2025-10-01,2025-10,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,23
+2025-10-01,2025-10,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,148,35,76.5,164.79,1
+2025-10-01,2025-10,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,29,12,45.33,96.38,23
+2025-10-01,2025-10,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,53,16,25.0,42.27,23
+2025-10-01,2025-10,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,135,31,77.91,155.4,7
+2025-10-01,2025-10,SKU-142,Calculator A,Office Supplies,Sharjah Store,304,76,25.26,50.88,1
+2025-10-01,2025-10,SKU-143,Calculator B,Office Supplies,Deira Store,176,76,71.39,107.23,99
+2025-10-01,2025-10,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,153,64,59.95,124.43,124
+2025-11-01,2025-11,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,54,14,406.32,690.36,6
+2025-11-01,2025-11,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,3
+2025-11-01,2025-11,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,27,10,396.48,653.4,11
+2025-11-01,2025-11,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,50,26,304.55,469.83,50
+2025-11-01,2025-11,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,38,16,268.67,403.82,26
+2025-11-01,2025-11,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,21,10,414.07,715.54,15
+2025-11-01,2025-11,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,32
+2025-11-01,2025-11,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,49,12,393.59,689.5,0
+2025-11-01,2025-11,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,19
+2025-11-01,2025-11,SKU-010,Laptop Stand A,Electronics,Deira Store,94,31,103.31,176.64,48
+2025-11-01,2025-11,SKU-011,Laptop Stand B,Electronics,Main Warehouse,102,38,87.89,146.84,76
+2025-11-01,2025-11,SKU-012,Laptop Stand C,Electronics,Main Warehouse,0,25,78.09,106.58,14
+2025-11-01,2025-11,SKU-013,Smart Watch A,Electronics,Sharjah Store,23,12,337.67,501.69,25
+2025-11-01,2025-11,SKU-014,Smart Watch B,Electronics,Sharjah Store,19,6,52.76,88.51,8
+2025-11-01,2025-11,SKU-015,Smart Watch C,Electronics,Main Warehouse,77,31,373.04,617.43,59
+2025-11-01,2025-11,SKU-016,Power Bank A,Electronics,Sharjah Store,134,45,149.49,230.79,56
+2025-11-01,2025-11,SKU-017,Power Bank B,Electronics,Sharjah Store,101,23,336.45,577.97,0
+2025-11-01,2025-11,SKU-018,Power Bank C,Electronics,Dubai Mall Store,48,22,133.93,184.87,35
+2025-11-01,2025-11,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,29
+2025-11-01,2025-11,SKU-020,Webcam B,Electronics,Dubai Mall Store,0,8,346.1,519.67,11
+2025-11-01,2025-11,SKU-021,Webcam C,Electronics,Main Warehouse,97,34,339.68,516.39,64
+2025-11-01,2025-11,SKU-022,Keyboard A,Electronics,Sharjah Store,83,24,78.07,136.48,32
+2025-11-01,2025-11,SKU-023,Keyboard B,Electronics,Sharjah Store,14,27,275.45,471.36,21
+2025-11-01,2025-11,SKU-024,Keyboard C,Electronics,Main Warehouse,40,18,74.45,127.58,32
+2025-11-01,2025-11,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,18,8,265.51,405.32,17
+2025-11-01,2025-11,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,78,28,290.11,465.79,29
+2025-11-01,2025-11,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,41,9,133.42,229.24,0
+2025-11-01,2025-11,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,0,10,55.61,104.82,4
+2025-11-01,2025-11,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,64,14,318.9,499.95,0
+2025-11-01,2025-11,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,75,25,51.39,75.26,44
+2025-11-01,2025-11,SKU-031,Blender A,Home & Kitchen,Sharjah Store,36,19,47.44,78.54,34
+2025-11-01,2025-11,SKU-032,Blender B,Home & Kitchen,Sharjah Store,0,24,191.18,295.93,34
+2025-11-01,2025-11,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,0,5,325.17,478.3,6
+2025-11-01,2025-11,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,43,17,203.41,348.8,38
+2025-11-01,2025-11,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,89,22,39.61,75.15,0
+2025-11-01,2025-11,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,106,30,337.43,492.45,36
+2025-11-01,2025-11,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,36,12,258.97,388.06,16
+2025-11-01,2025-11,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,45,18,313.64,549.83,42
+2025-11-01,2025-11,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,83,32,57.81,95.7,69
+2025-11-01,2025-11,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,29,8,61.69,108.8,7
+2025-11-01,2025-11,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,40
+2025-11-01,2025-11,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,88,33,337.13,495.35,40
+2025-11-01,2025-11,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,50,32,203.59,348.42,80
+2025-11-01,2025-11,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,29,8,63.62,108.8,5
+2025-11-01,2025-11,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,73,32,148.54,254.27,68
+2025-11-01,2025-11,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,24,13,253.18,459.52,36
+2025-11-01,2025-11,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,18
+2025-11-01,2025-11,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,0,10,104.97,152.33,7
+2025-11-01,2025-11,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,63,28,178.46,295.45,37
+2025-11-01,2025-11,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,32,20,59.11,120.22,51
+2025-11-01,2025-11,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,16,8,59.61,113.15,18
+2025-11-01,2025-11,SKU-052,Denim Jeans A,Clothing,Sharjah Store,48,19,117.14,234.03,39
+2025-11-01,2025-11,SKU-053,Denim Jeans B,Clothing,Deira Store,149,44,103.91,194.85,60
+2025-11-01,2025-11,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,50,18,163.65,384.34,30
+2025-11-01,2025-11,SKU-055,Hoodie A,Clothing,Main Warehouse,122,48,160.48,282.61,62
+2025-11-01,2025-11,SKU-056,Hoodie B,Clothing,Dubai Mall Store,73,33,155.69,302.66,61
+2025-11-01,2025-11,SKU-057,Hoodie C,Clothing,Dubai Mall Store,27,12,17.26,34.51,20
+2025-11-01,2025-11,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,21,8,90.58,215.37,20
+2025-11-01,2025-11,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,134,52,33.82,73.95,73
+2025-11-01,2025-11,SKU-060,Running Shoes C,Clothing,Main Warehouse,146,43,78.45,172.58,48
+2025-11-01,2025-11,SKU-061,Cap A,Clothing,Deira Store,44,14,53.21,99.25,15
+2025-11-01,2025-11,SKU-062,Cap B,Clothing,Dubai Mall Store,113,38,79.06,162.65,65
+2025-11-01,2025-11,SKU-063,Cap C,Clothing,Deira Store,69,34,143.05,331.59,59
+2025-11-01,2025-11,SKU-064,Summer Dress A,Clothing,Deira Store,160,56,122.48,291.53,94
+2025-11-01,2025-11,SKU-065,Summer Dress B,Clothing,Main Warehouse,114,59,53.21,106.1,141
+2025-11-01,2025-11,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,73,15,58.31,129.0,0
+2025-11-01,2025-11,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,15,8,68.35,155.93,16
+2025-11-01,2025-11,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,87,28,122.62,268.98,40
+2025-11-01,2025-11,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,145,43,98.14,233.65,31
+2025-11-01,2025-11,SKU-070,Socks Pack A,Clothing,Deira Store,81,34,39.76,83.55,47
+2025-11-01,2025-11,SKU-071,Socks Pack B,Clothing,Main Warehouse,115,60,140.85,242.13,137
+2025-11-01,2025-11,SKU-072,Socks Pack C,Clothing,Sharjah Store,3,18,142.41,259.24,19
+2025-11-01,2025-11,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,0,45,128.34,264.92,43
+2025-11-01,2025-11,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,43,15,11.39,24.83,25
+2025-11-01,2025-11,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,65,24,84.75,169.13,37
+2025-11-01,2025-11,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,106,53,19.91,34.09,89
+2025-11-01,2025-11,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,0,28,66.4,155.9,17
+2025-11-01,2025-11,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,88,33,128.21,316.2,54
+2025-11-01,2025-11,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,31,20,92.47,213.64,40
+2025-11-01,2025-11,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,0,41,127.28,255.07,47
+2025-11-01,2025-11,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,0,50,46.5,97.64,21
+2025-11-01,2025-11,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,0,67,77.54,141.72,86
+2025-11-01,2025-11,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,71,50,24.03,41.91,122
+2025-11-01,2025-11,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,54,19,17.62,30.65,38
+2025-11-01,2025-11,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,198,64,65.52,141.86,71
+2025-11-01,2025-11,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,43,17,61.31,136.54,25
+2025-11-01,2025-11,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,90,36,130.75,299.59,54
+2025-11-01,2025-11,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,53,16,134.2,345.83,0
+2025-11-01,2025-11,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,64,30,104.4,207.37,75
+2025-11-01,2025-11,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,69,16,101.47,246.94,0
+2025-11-01,2025-11,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,35
+2025-11-01,2025-11,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,81,28,77.75,186.87,39
+2025-11-01,2025-11,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,124,51,62.07,116.39,108
+2025-11-01,2025-11,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,21,19,116.55,239.86,49
+2025-11-01,2025-11,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,44,10,71.89,175.59,0
+2025-11-01,2025-11,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,0,38,27.76,72.08,53
+2025-11-01,2025-11,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,44,26,211.52,330.23,52
+2025-11-01,2025-11,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,47,15,104.2,178.06,17
+2025-11-01,2025-11,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,36,11,209.24,373.27,17
+2025-11-01,2025-11,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,54,24,163.11,257.5,42
+2025-11-01,2025-11,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,42,21,87.26,131.44,34
+2025-11-01,2025-11,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,49,20,88.65,171.6,45
+2025-11-01,2025-11,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,21,7,54.84,86.86,12
+2025-11-01,2025-11,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,45,25,59.37,115.88,46
+2025-11-01,2025-11,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,16,21,211.95,360.72,64
+2025-11-01,2025-11,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,37,14,213.28,410.17,25
+2025-11-01,2025-11,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,69,26,124.33,200.49,40
+2025-11-01,2025-11,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,16,6,46.56,89.12,10
+2025-11-01,2025-11,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,61,24,177.38,279.9,48
+2025-11-01,2025-11,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,67,30,90.47,167.66,77
+2025-11-01,2025-11,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,0,26,53.91,81.85,38
+2025-11-01,2025-11,SKU-112,Football A,Sports & Fitness,Main Warehouse,13,7,179.88,351.13,15
+2025-11-01,2025-11,SKU-113,Football B,Sports & Fitness,Sharjah Store,26,6,123.32,215.42,2
+2025-11-01,2025-11,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,15,8,38.68,75.5,19
+2025-11-01,2025-11,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,90,23,114.15,182.71,1
+2025-11-01,2025-11,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,42,9,176.06,285.58,0
+2025-11-01,2025-11,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,1,20,205.96,411.3,27
+2025-11-01,2025-11,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,43,27,40.76,77.11,65
+2025-11-01,2025-11,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,28,10,80.82,123.11,15
+2025-11-01,2025-11,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,39,26,206.82,311.74,56
+2025-11-01,2025-11,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,57,14,59.36,116.53,0
+2025-11-01,2025-11,SKU-122,Notebook Pack B,Office Supplies,Deira Store,51,12,83.46,125.61,2
+2025-11-01,2025-11,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,84,36,28.5,56.96,74
+2025-11-01,2025-11,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,152,64,82.24,177.52,113
+2025-11-01,2025-11,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,0,33,29.83,52.16,39
+2025-11-01,2025-11,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,44
+2025-11-01,2025-11,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,111,26,33.04,55.55,1
+2025-11-01,2025-11,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,75,41,88.92,168.85,83
+2025-11-01,2025-11,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,172,50,21.76,45.84,1
+2025-11-01,2025-11,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,134,32,12.2,21.6,3
+2025-11-01,2025-11,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,39,23,12.36,23.13,46
+2025-11-01,2025-11,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,90,45,74.27,123.58,101
+2025-11-01,2025-11,SKU-133,Stapler A,Office Supplies,Main Warehouse,0,22,79.48,149.88,12
+2025-11-01,2025-11,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,32
+2025-11-01,2025-11,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,84
+2025-11-01,2025-11,SKU-136,File Folders A,Office Supplies,Sharjah Store,121,67,53.69,87.32,133
+2025-11-01,2025-11,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,51
+2025-11-01,2025-11,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,146,35,76.5,164.79,2
+2025-11-01,2025-11,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,31,12,45.33,96.38,16
+2025-11-01,2025-11,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,36,16,25.0,42.27,33
+2025-11-01,2025-11,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,110,31,77.91,155.4,25
+2025-11-01,2025-11,SKU-142,Calculator A,Office Supplies,Sharjah Store,300,76,25.26,50.88,4
+2025-11-01,2025-11,SKU-143,Calculator B,Office Supplies,Deira Store,171,76,71.39,107.23,130
+2025-11-01,2025-11,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,174,64,59.95,124.43,100
+2025-12-01,2025-12,SKU-001,Wireless Mouse A,Electronics,Main Warehouse,41,14,406.32,690.36,26
+2025-12-01,2025-12,SKU-002,Wireless Mouse B,Electronics,Sharjah Store,0,6,236.17,345.13,2
+2025-12-01,2025-12,SKU-003,Wireless Mouse C,Electronics,Dubai Mall Store,29,10,396.48,653.4,9
+2025-12-01,2025-12,SKU-004,Bluetooth Headphones A,Electronics,Deira Store,45,26,304.55,469.83,60
+2025-12-01,2025-12,SKU-005,Bluetooth Headphones B,Electronics,Deira Store,39,16,268.67,403.82,23
+2025-12-01,2025-12,SKU-006,Bluetooth Headphones C,Electronics,Main Warehouse,17,10,414.07,715.54,18
+2025-12-01,2025-12,SKU-007,USB-C Charger A,Electronics,Main Warehouse,0,29,266.0,363.77,41
+2025-12-01,2025-12,SKU-008,USB-C Charger B,Electronics,Dubai Mall Store,48,12,393.59,689.5,1
+2025-12-01,2025-12,SKU-009,USB-C Charger C,Electronics,Sharjah Store,0,14,182.98,291.45,8
+2025-12-01,2025-12,SKU-010,Laptop Stand A,Electronics,Deira Store,71,31,103.31,176.64,54
+2025-12-01,2025-12,SKU-011,Laptop Stand B,Electronics,Main Warehouse,80,38,87.89,146.84,67
+2025-12-01,2025-12,SKU-012,Laptop Stand C,Electronics,Main Warehouse,0,25,78.09,106.58,36
+2025-12-01,2025-12,SKU-013,Smart Watch A,Electronics,Sharjah Store,26,12,337.67,501.69,20
+2025-12-01,2025-12,SKU-014,Smart Watch B,Electronics,Sharjah Store,12,6,52.76,88.51,14
+2025-12-01,2025-12,SKU-015,Smart Watch C,Electronics,Main Warehouse,80,31,373.04,617.43,46
+2025-12-01,2025-12,SKU-016,Power Bank A,Electronics,Sharjah Store,117,45,149.49,230.79,60
+2025-12-01,2025-12,SKU-017,Power Bank B,Electronics,Sharjah Store,101,23,336.45,577.97,0
+2025-12-01,2025-12,SKU-018,Power Bank C,Electronics,Dubai Mall Store,68,22,133.93,184.87,38
+2025-12-01,2025-12,SKU-019,Webcam A,Electronics,Deira Store,0,23,226.6,307.45,16
+2025-12-01,2025-12,SKU-020,Webcam B,Electronics,Dubai Mall Store,0,8,346.1,519.67,11
+2025-12-01,2025-12,SKU-021,Webcam C,Electronics,Main Warehouse,81,34,339.68,516.39,65
+2025-12-01,2025-12,SKU-022,Keyboard A,Electronics,Sharjah Store,74,24,78.07,136.48,32
+2025-12-01,2025-12,SKU-023,Keyboard B,Electronics,Sharjah Store,0,27,275.45,471.36,24
+2025-12-01,2025-12,SKU-024,Keyboard C,Electronics,Main Warehouse,40,18,74.45,127.58,32
+2025-12-01,2025-12,SKU-025,Air Fryer A,Home & Kitchen,Deira Store,32,8,265.51,405.32,5
+2025-12-01,2025-12,SKU-026,Air Fryer B,Home & Kitchen,Deira Store,61,28,290.11,465.79,48
+2025-12-01,2025-12,SKU-027,Air Fryer C,Home & Kitchen,Sharjah Store,41,9,133.42,229.24,0
+2025-12-01,2025-12,SKU-028,Electric Kettle A,Home & Kitchen,Deira Store,0,10,55.61,104.82,3
+2025-12-01,2025-12,SKU-029,Electric Kettle B,Home & Kitchen,Deira Store,64,14,318.9,499.95,0
+2025-12-01,2025-12,SKU-030,Electric Kettle C,Home & Kitchen,Dubai Mall Store,53,25,51.39,75.26,40
+2025-12-01,2025-12,SKU-031,Blender A,Home & Kitchen,Sharjah Store,38,19,47.44,78.54,31
+2025-12-01,2025-12,SKU-032,Blender B,Home & Kitchen,Sharjah Store,0,24,191.18,295.93,14
+2025-12-01,2025-12,SKU-033,Blender C,Home & Kitchen,Dubai Mall Store,0,5,325.17,478.3,3
+2025-12-01,2025-12,SKU-034,Non-Stick Pan A,Home & Kitchen,Main Warehouse,50,17,203.41,348.8,26
+2025-12-01,2025-12,SKU-035,Non-Stick Pan B,Home & Kitchen,Main Warehouse,89,22,39.61,75.15,0
+2025-12-01,2025-12,SKU-036,Non-Stick Pan C,Home & Kitchen,Main Warehouse,89,30,337.43,492.45,54
+2025-12-01,2025-12,SKU-037,Dinner Set A,Home & Kitchen,Deira Store,30,12,258.97,388.06,18
+2025-12-01,2025-12,SKU-038,Dinner Set B,Home & Kitchen,Dubai Mall Store,43,18,313.64,549.83,26
+2025-12-01,2025-12,SKU-039,Dinner Set C,Home & Kitchen,Main Warehouse,74,32,57.81,95.7,74
+2025-12-01,2025-12,SKU-040,Storage Box A,Home & Kitchen,Main Warehouse,8,8,61.69,108.8,22
+2025-12-01,2025-12,SKU-041,Storage Box B,Home & Kitchen,Main Warehouse,0,33,200.63,285.9,40
+2025-12-01,2025-12,SKU-042,Storage Box C,Home & Kitchen,Dubai Mall Store,50,33,337.13,495.35,89
+2025-12-01,2025-12,SKU-043,Table Lamp A,Home & Kitchen,Dubai Mall Store,77,32,203.59,348.42,64
+2025-12-01,2025-12,SKU-044,Table Lamp B,Home & Kitchen,Dubai Mall Store,31,8,63.62,108.8,7
+2025-12-01,2025-12,SKU-045,Table Lamp C,Home & Kitchen,Dubai Mall Store,123,32,148.54,254.27,25
+2025-12-01,2025-12,SKU-046,Vacuum Cleaner A,Home & Kitchen,Dubai Mall Store,28,13,253.18,459.52,24
+2025-12-01,2025-12,SKU-047,Vacuum Cleaner B,Home & Kitchen,Deira Store,0,14,127.72,241.93,21
+2025-12-01,2025-12,SKU-048,Vacuum Cleaner C,Home & Kitchen,Deira Store,0,10,104.97,152.33,4
+2025-12-01,2025-12,SKU-049,Cotton T-Shirt A,Clothing,Main Warehouse,85,28,178.46,295.45,43
+2025-12-01,2025-12,SKU-050,Cotton T-Shirt B,Clothing,Sharjah Store,49,20,59.11,120.22,47
+2025-12-01,2025-12,SKU-051,Cotton T-Shirt C,Clothing,Dubai Mall Store,22,8,59.61,113.15,12
+2025-12-01,2025-12,SKU-052,Denim Jeans A,Clothing,Sharjah Store,39,19,117.14,234.03,33
+2025-12-01,2025-12,SKU-053,Denim Jeans B,Clothing,Deira Store,79,44,103.91,194.85,106
+2025-12-01,2025-12,SKU-054,Denim Jeans C,Clothing,Dubai Mall Store,62,18,163.65,384.34,22
+2025-12-01,2025-12,SKU-055,Hoodie A,Clothing,Main Warehouse,97,48,160.48,282.61,103
+2025-12-01,2025-12,SKU-056,Hoodie B,Clothing,Dubai Mall Store,96,33,155.69,302.66,59
+2025-12-01,2025-12,SKU-057,Hoodie C,Clothing,Dubai Mall Store,36,12,17.26,34.51,13
+2025-12-01,2025-12,SKU-058,Running Shoes A,Clothing,Dubai Mall Store,26,8,90.58,215.37,11
+2025-12-01,2025-12,SKU-059,Running Shoes B,Clothing,Dubai Mall Store,90,52,33.82,73.95,145
+2025-12-01,2025-12,SKU-060,Running Shoes C,Clothing,Main Warehouse,83,43,78.45,172.58,88
+2025-12-01,2025-12,SKU-061,Cap A,Clothing,Deira Store,42,14,53.21,99.25,24
+2025-12-01,2025-12,SKU-062,Cap B,Clothing,Dubai Mall Store,56,38,79.06,162.65,92
+2025-12-01,2025-12,SKU-063,Cap C,Clothing,Deira Store,39,34,143.05,331.59,85
+2025-12-01,2025-12,SKU-064,Summer Dress A,Clothing,Deira Store,77,56,122.48,291.53,138
+2025-12-01,2025-12,SKU-065,Summer Dress B,Clothing,Main Warehouse,108,59,53.21,106.1,108
+2025-12-01,2025-12,SKU-066,Summer Dress C,Clothing,Dubai Mall Store,73,15,58.31,129.0,0
+2025-12-01,2025-12,SKU-067,Formal Shirt A,Clothing,Dubai Mall Store,30,8,68.35,155.93,4
+2025-12-01,2025-12,SKU-068,Formal Shirt B,Clothing,Dubai Mall Store,57,28,122.62,268.98,48
+2025-12-01,2025-12,SKU-069,Formal Shirt C,Clothing,Dubai Mall Store,102,43,98.14,233.65,77
+2025-12-01,2025-12,SKU-070,Socks Pack A,Clothing,Deira Store,89,34,39.76,83.55,68
+2025-12-01,2025-12,SKU-071,Socks Pack B,Clothing,Main Warehouse,153,60,140.85,242.13,126
+2025-12-01,2025-12,SKU-072,Socks Pack C,Clothing,Sharjah Store,0,18,142.41,259.24,8
+2025-12-01,2025-12,SKU-073,Shampoo A,Beauty & Personal Care,Sharjah Store,0,45,128.34,264.92,15
+2025-12-01,2025-12,SKU-074,Shampoo B,Beauty & Personal Care,Sharjah Store,44,15,11.39,24.83,16
+2025-12-01,2025-12,SKU-075,Shampoo C,Beauty & Personal Care,Deira Store,67,24,84.75,169.13,39
+2025-12-01,2025-12,SKU-076,Face Serum A,Beauty & Personal Care,Dubai Mall Store,168,53,19.91,34.09,83
+2025-12-01,2025-12,SKU-077,Face Serum B,Beauty & Personal Care,Dubai Mall Store,0,28,66.4,155.9,40
+2025-12-01,2025-12,SKU-078,Face Serum C,Beauty & Personal Care,Sharjah Store,100,33,128.21,316.2,56
+2025-12-01,2025-12,SKU-079,Moisturizer A,Beauty & Personal Care,Main Warehouse,48,20,92.47,213.64,34
+2025-12-01,2025-12,SKU-080,Moisturizer B,Beauty & Personal Care,Main Warehouse,0,41,127.28,255.07,58
+2025-12-01,2025-12,SKU-081,Moisturizer C,Beauty & Personal Care,Main Warehouse,23,50,46.5,97.64,49
+2025-12-01,2025-12,SKU-082,Perfume A,Beauty & Personal Care,Main Warehouse,0,67,77.54,141.72,44
+2025-12-01,2025-12,SKU-083,Perfume B,Beauty & Personal Care,Sharjah Store,77,50,24.03,41.91,133
+2025-12-01,2025-12,SKU-084,Perfume C,Beauty & Personal Care,Dubai Mall Store,66,19,17.62,30.65,20
+2025-12-01,2025-12,SKU-085,Hair Dryer A,Beauty & Personal Care,Dubai Mall Store,165,64,65.52,141.86,133
+2025-12-01,2025-12,SKU-086,Hair Dryer B,Beauty & Personal Care,Deira Store,42,17,61.31,136.54,39
+2025-12-01,2025-12,SKU-087,Hair Dryer C,Beauty & Personal Care,Sharjah Store,82,36,130.75,299.59,56
+2025-12-01,2025-12,SKU-088,Sunscreen A,Beauty & Personal Care,Deira Store,53,16,134.2,345.83,0
+2025-12-01,2025-12,SKU-089,Sunscreen B,Beauty & Personal Care,Sharjah Store,60,30,104.4,207.37,49
+2025-12-01,2025-12,SKU-090,Sunscreen C,Beauty & Personal Care,Sharjah Store,69,16,101.47,246.94,0
+2025-12-01,2025-12,SKU-091,Lipstick A,Beauty & Personal Care,Dubai Mall Store,0,26,71.02,137.9,38
+2025-12-01,2025-12,SKU-092,Lipstick B,Beauty & Personal Care,Deira Store,70,28,77.75,186.87,38
+2025-12-01,2025-12,SKU-093,Lipstick C,Beauty & Personal Care,Main Warehouse,148,51,62.07,116.39,87
+2025-12-01,2025-12,SKU-094,Body Lotion A,Beauty & Personal Care,Dubai Mall Store,24,19,116.55,239.86,43
+2025-12-01,2025-12,SKU-095,Body Lotion B,Beauty & Personal Care,Deira Store,41,10,71.89,175.59,3
+2025-12-01,2025-12,SKU-096,Body Lotion C,Beauty & Personal Care,Sharjah Store,0,38,27.76,72.08,47
+2025-12-01,2025-12,SKU-097,Yoga Mat A,Sports & Fitness,Dubai Mall Store,56,26,211.52,330.23,50
+2025-12-01,2025-12,SKU-098,Yoga Mat B,Sports & Fitness,Deira Store,35,15,104.2,178.06,27
+2025-12-01,2025-12,SKU-099,Yoga Mat C,Sports & Fitness,Sharjah Store,16,11,209.24,373.27,30
+2025-12-01,2025-12,SKU-100,Dumbbell Set A,Sports & Fitness,Sharjah Store,57,24,163.11,257.5,48
+2025-12-01,2025-12,SKU-101,Dumbbell Set B,Sports & Fitness,Deira Store,36,21,87.26,131.44,50
+2025-12-01,2025-12,SKU-102,Dumbbell Set C,Sports & Fitness,Main Warehouse,40,20,88.65,171.6,37
+2025-12-01,2025-12,SKU-103,Resistance Bands A,Sports & Fitness,Sharjah Store,20,7,54.84,86.86,12
+2025-12-01,2025-12,SKU-104,Resistance Bands B,Sports & Fitness,Dubai Mall Store,48,25,59.37,115.88,54
+2025-12-01,2025-12,SKU-105,Resistance Bands C,Sports & Fitness,Dubai Mall Store,45,21,211.95,360.72,37
+2025-12-01,2025-12,SKU-106,Water Bottle A,Sports & Fitness,Sharjah Store,53,14,213.28,410.17,10
+2025-12-01,2025-12,SKU-107,Water Bottle B,Sports & Fitness,Deira Store,59,26,124.33,200.49,44
+2025-12-01,2025-12,SKU-108,Water Bottle C,Sports & Fitness,Dubai Mall Store,21,6,46.56,89.12,8
+2025-12-01,2025-12,SKU-109,Cycling Gloves A,Sports & Fitness,Main Warehouse,92,24,177.38,279.9,23
+2025-12-01,2025-12,SKU-110,Cycling Gloves B,Sports & Fitness,Dubai Mall Store,52,30,90.47,167.66,55
+2025-12-01,2025-12,SKU-111,Cycling Gloves C,Sports & Fitness,Sharjah Store,0,26,53.91,81.85,28
+2025-12-01,2025-12,SKU-112,Football A,Sports & Fitness,Main Warehouse,10,7,179.88,351.13,17
+2025-12-01,2025-12,SKU-113,Football B,Sports & Fitness,Sharjah Store,15,6,123.32,215.42,11
+2025-12-01,2025-12,SKU-114,Football C,Sports & Fitness,Dubai Mall Store,19,8,38.68,75.5,12
+2025-12-01,2025-12,SKU-115,Skipping Rope A,Sports & Fitness,Dubai Mall Store,89,23,114.15,182.71,1
+2025-12-01,2025-12,SKU-116,Skipping Rope B,Sports & Fitness,Deira Store,42,9,176.06,285.58,0
+2025-12-01,2025-12,SKU-117,Skipping Rope C,Sports & Fitness,Dubai Mall Store,0,20,205.96,411.3,10
+2025-12-01,2025-12,SKU-118,Gym Bag A,Sports & Fitness,Dubai Mall Store,62,27,40.76,77.11,60
+2025-12-01,2025-12,SKU-119,Gym Bag B,Sports & Fitness,Sharjah Store,26,10,80.82,123.11,22
+2025-12-01,2025-12,SKU-120,Gym Bag C,Sports & Fitness,Dubai Mall Store,92,26,206.82,311.74,30
+2025-12-01,2025-12,SKU-121,Notebook Pack A,Office Supplies,Sharjah Store,56,14,59.36,116.53,1
+2025-12-01,2025-12,SKU-122,Notebook Pack B,Office Supplies,Deira Store,51,12,83.46,125.61,0
+2025-12-01,2025-12,SKU-123,Notebook Pack C,Office Supplies,Sharjah Store,77,36,28.5,56.96,67
+2025-12-01,2025-12,SKU-124,Ballpoint Pens A,Office Supplies,Sharjah Store,201,64,82.24,177.52,87
+2025-12-01,2025-12,SKU-125,Ballpoint Pens B,Office Supplies,Main Warehouse,0,33,29.83,52.16,41
+2025-12-01,2025-12,SKU-126,Ballpoint Pens C,Office Supplies,Dubai Mall Store,0,74,36.28,68.25,84
+2025-12-01,2025-12,SKU-127,Desk Organizer A,Office Supplies,Sharjah Store,111,26,33.04,55.55,0
+2025-12-01,2025-12,SKU-128,Desk Organizer B,Office Supplies,Sharjah Store,58,41,88.92,168.85,95
+2025-12-01,2025-12,SKU-129,Desk Organizer C,Office Supplies,Sharjah Store,170,50,21.76,45.84,2
+2025-12-01,2025-12,SKU-130,Printer Paper A,Office Supplies,Main Warehouse,133,32,12.2,21.6,1
+2025-12-01,2025-12,SKU-131,Printer Paper B,Office Supplies,Sharjah Store,50,23,12.36,23.13,36
+2025-12-01,2025-12,SKU-132,Printer Paper C,Office Supplies,Main Warehouse,110,45,74.27,123.58,84
+2025-12-01,2025-12,SKU-133,Stapler A,Office Supplies,Main Warehouse,0,22,79.48,149.88,14
+2025-12-01,2025-12,SKU-134,Stapler B,Office Supplies,Deira Store,0,75,84.4,160.38,83
+2025-12-01,2025-12,SKU-135,Stapler C,Office Supplies,Dubai Mall Store,0,63,30.03,48.43,75
+2025-12-01,2025-12,SKU-136,File Folders A,Office Supplies,Sharjah Store,170,67,53.69,87.32,86
+2025-12-01,2025-12,SKU-137,File Folders B,Office Supplies,Sharjah Store,0,46,63.59,105.25,15
+2025-12-01,2025-12,SKU-138,File Folders C,Office Supplies,Dubai Mall Store,146,35,76.5,164.79,0
+2025-12-01,2025-12,SKU-139,Whiteboard Markers A,Office Supplies,Deira Store,30,12,45.33,96.38,25
+2025-12-01,2025-12,SKU-140,Whiteboard Markers B,Office Supplies,Dubai Mall Store,45,16,25.0,42.27,17
+2025-12-01,2025-12,SKU-141,Whiteboard Markers C,Office Supplies,Sharjah Store,69,31,77.91,155.4,70
+2025-12-01,2025-12,SKU-142,Calculator A,Office Supplies,Sharjah Store,299,76,25.26,50.88,1
+2025-12-01,2025-12,SKU-143,Calculator B,Office Supplies,Deira Store,125,76,71.39,107.23,157
+2025-12-01,2025-12,SKU-144,Calculator C,Office Supplies,Dubai Mall Store,160,64,59.95,124.43,117
